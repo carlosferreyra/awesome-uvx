@@ -67,8 +67,8 @@
               "description": "Show the in-progress issue, the next ready issue and the latest result per repo"
             }
           ],
-          "version": "0.7.61",
-          "last_release": "2026-11-22"
+          "version": "0.7.76",
+          "last_release": "2026-11-30"
         },
         "rote-cli": {
           "description": "Compile an AI agent skill into a typed, deterministic pipeline with per-step tests",
@@ -138,8 +138,8 @@
               "cmd": "uvx --from jc jc --help"
             }
           ],
-          "version": "1.26.2",
-          "last_release": "2026-10-29"
+          "version": "1.26.3",
+          "last_release": "2026-11-29"
         },
         "jello": {
           "description": "Filter JSON and JSON Lines using Python expressions",
@@ -206,8 +206,8 @@
           "execs": [
             "harlequin"
           ],
-          "version": "2.17.0",
-          "last_release": "2026-10-26"
+          "version": "2.18.0",
+          "last_release": "2026-11-25"
         },
         "iredis": {
           "description": "Iredis is a Redis terminal client with auto-completion and syntax highlighting.",
@@ -233,8 +233,8 @@
           "execs": [
             "mycli"
           ],
-          "version": "2.32.0",
-          "last_release": "2026-11-21"
+          "version": "2.32.2",
+          "last_release": "2026-11-28"
         },
         "peewee": {
           "description": "Generate Peewee model code by introspecting existing databases",
@@ -280,8 +280,8 @@
           "execs": [
             "sqlite-utils"
           ],
-          "version": "4.2.1",
-          "last_release": "2026-08-13"
+          "version": "4.2.2",
+          "last_release": "2026-11-29"
         },
         "sqlparse": {
           "description": "Sqlparse is a non-validating SQL parser for Python.",
@@ -373,8 +373,8 @@
           "execs": [
             "typer"
           ],
-          "version": "0.29.2",
-          "last_release": "2026-11-18"
+          "version": "0.29.3",
+          "last_release": "2026-11-26"
         }
       }
     },
@@ -394,8 +394,8 @@
               "description": "Convert a Markdown file to HTML"
             }
           ],
-          "version": "3.11.3",
-          "last_release": "2026-11-05"
+          "version": "3.11.4",
+          "last_release": "2026-11-25"
         },
         "pdoc": {
           "description": "Auto-generate API documentation for Python projects",
@@ -606,8 +606,8 @@
           "execs": [
             "uvicorn"
           ],
-          "version": "0.54.0",
-          "last_release": "2026-09-25"
+          "version": "0.55.0",
+          "last_release": "2026-11-28"
         }
       }
     },
@@ -631,8 +631,8 @@
             "coverage",
             "coverage3"
           ],
-          "version": "7.17.5",
-          "last_release": "2026-11-23"
+          "version": "7.18.0",
+          "last_release": "2026-11-29"
         },
         "deptry": {
           "description": "Check Python projects for dependency declaration issues",
@@ -714,8 +714,8 @@
             "schemathesis",
             "st"
           ],
-          "version": "4.34.0",
-          "last_release": "2026-11-22"
+          "version": "4.34.4",
+          "last_release": "2026-11-27"
         },
         "tavern": {
           "description": "pytest plugin, command-line tool, and Python library for automated testing of APIs",
@@ -732,8 +732,8 @@
           "execs": [
             "tox"
           ],
-          "version": "4.67.15",
-          "last_release": "2026-11-17"
+          "version": "4.67.17",
+          "last_release": "2026-11-28"
         },
         "ty": {
           "description": "An extremely fast Python type checker and language server",
@@ -741,8 +741,8 @@
           "execs": [
             "ty"
           ],
-          "version": "0.0.108",
-          "last_release": "2026-11-22"
+          "version": "0.0.114",
+          "last_release": "2026-11-30"
         },
         "vulture": {
           "description": "Find unused code in Python projects",
@@ -770,8 +770,8 @@
               "description": "Validate data.json against a local JSON Schema"
             }
           ],
-          "version": "0.39.0",
-          "last_release": "2026-10-26"
+          "version": "0.40.0",
+          "last_release": "2026-11-28"
         }
       }
     },
@@ -790,8 +790,8 @@
               "cmd": "uvx --from memray memray run script.py"
             }
           ],
-          "version": "1.20.0",
-          "last_release": "2026-08-07"
+          "version": "1.21.0",
+          "last_release": "2026-11-26"
         },
         "scalene": {
           "description": "Profile CPU, GPU, and memory usage in Python programs",
@@ -824,8 +824,8 @@
               "cmd": "uvx --from bump-my-version bump-my-version --help"
             }
           ],
-          "version": "1.8.1",
-          "last_release": "2026-11-01"
+          "version": "1.8.4",
+          "last_release": "2026-11-26"
         },
         "commitizen": {
           "description": "Standardize commit messages, version bumps, and changelogs",
@@ -839,8 +839,8 @@
               "cmd": "uvx --from commitizen cz --help"
             }
           ],
-          "version": "4.20.0",
-          "last_release": "2026-11-23"
+          "version": "4.20.1",
+          "last_release": "2026-11-24"
         },
         "pipx": {
           "description": "Install and run Python applications in isolated environments",
@@ -848,8 +848,8 @@
           "execs": [
             "pipx"
           ],
-          "version": "1.18.19",
-          "last_release": "2026-11-17"
+          "version": "1.19.2",
+          "last_release": "2026-11-28"
         },
         "poetry": {
           "description": "Python packaging and dependency management",
@@ -884,8 +884,8 @@
             "pyarmor-8",
             "pyarmor-auth"
           ],
-          "version": "9.3.0",
-          "last_release": "2026-11-13"
+          "version": "9.3.1",
+          "last_release": "2026-11-23"
         },
         "pyinstaller": {
           "description": "Convert Python programs into stand-alone executables",
@@ -923,8 +923,8 @@
           "execs": [
             "uv"
           ],
-          "version": "0.13.9",
-          "last_release": "2026-11-17"
+          "version": "0.13.10",
+          "last_release": "2026-11-24"
         },
         "uv-upsync": {
           "description": "uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml",
@@ -932,8 +932,8 @@
           "execs": [
             "uv-upsync"
           ],
-          "version": "2.4.3",
-          "last_release": "2026-11-20"
+          "version": "2.4.4",
+          "last_release": "2026-11-28"
         },
         "wheelgap": {
           "description": "Find dependencies in a lockfile that have no prebuilt wheel for your target platform (ARM, Alpine, Windows ARM, free-threaded Python)",
@@ -946,8 +946,8 @@
               "cmd": "uvx wheelgap numpy psycopg2 -p 3.13 -t linux-aarch64,musl-x86_64"
             }
           ],
-          "version": "0.13.0",
-          "last_release": "2026-11-16"
+          "version": "0.15.0",
+          "last_release": "2026-11-30"
         }
       }
     },
@@ -1143,8 +1143,8 @@
           "execs": [
             "prefect"
           ],
-          "version": "3.9.4",
-          "last_release": "2026-11-19"
+          "version": "3.9.5",
+          "last_release": "2026-11-24"
         },
         "rq": {
           "description": "Simple job queues for Python",
@@ -1154,8 +1154,8 @@
             "rqinfo",
             "rqworker"
           ],
-          "version": "3.0.0",
-          "last_release": "2026-10-28"
+          "version": "3.0.1",
+          "last_release": "2026-11-28"
         }
       }
     },
@@ -1249,8 +1249,8 @@
               "description": "Load a tmux session from a YAML config file"
             }
           ],
-          "version": "1.81.0",
-          "last_release": "2026-11-23"
+          "version": "1.84.0",
+          "last_release": "2026-11-29"
         },
         "xonsh": {
           "description": "Python-powered shell",
@@ -1304,8 +1304,8 @@
               "description": "Extract audio as MP3; requires external ffmpeg and ffprobe binaries. Site support may also require a supported JavaScript runtime and yt-dlp-ejs"
             }
           ],
-          "version": "2026.10.26",
-          "last_release": "2026-10-26"
+          "version": "2026.11.23",
+          "last_release": "2026-11-23"
         }
       }
     },
@@ -1347,8 +1347,8 @@
               "description": "Receive a file using the one-time code from the sender"
             }
           ],
-          "version": "0.24.0",
-          "last_release": "2026-05-05"
+          "version": "0.25.0",
+          "last_release": "2026-11-26"
         },
         "pyclean": {
           "description": "Pure Python cross-platform pycache cleaner",
