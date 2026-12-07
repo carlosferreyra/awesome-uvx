@@ -79,33 +79,12 @@ jobs:
 
   publish:
     needs: generate
-    if: needs.generate.outputs.changed == 'true' && vars.PYPI_SYNC_APP_CLIENT_ID != ''
+    if: needs.generate.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
     environment: pypi-sync-publish
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    env:
-      SYNC_BRANCH: chore/sync-pypi-release-metadata
     steps:
-      - name: Checkout the same revision as the generator
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ github.sha }}
-          persist-credentials: false
-
-      - name: Retrieve the validated patch
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: validated-metadata
-          path: ${{ runner.temp }}/validated-metadata
-
-      - name: Apply the catalog-only patch
-        shell: bash
-        run: |
-          git apply --include=tools.json --include=README.md "$RUNNER_TEMP/validated-metadata/metadata.patch"
-          git diff --check
-          git diff --quiet -- . ':!tools.json' ':!README.md'
-
-      - name: Mint a repository-scoped publish token
+      - name: Mint a token for awesome-uvx
         id: app
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
@@ -115,7 +94,36 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
 
+      - name: Verify the App token and required check
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          gh api installation/repositories |
+            jq -e --arg repo "$GITHUB_REPOSITORY" '[.repositories[].full_name] == [$repo]'
+          gh api "repos/$GITHUB_REPOSITORY/rules/branches/main" | jq -e '
+            any(.[]; .type == "required_status_checks" and
+              any(.parameters.required_status_checks[]; .context == "Required catalog checks"))'
+
+      - name: Checkout the validated base
+        if: needs.generate.outputs.changed == 'true'
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Download the validated patch
+        if: needs.generate.outputs.changed == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: validated-metadata
+          path: ${{ runner.temp }}/validated-metadata
+
+      - name: Apply the validated patch
+        if: needs.generate.outputs.changed == 'true'
+        run: git apply --include=tools.json --include=README.md "$RUNNER_TEMP/validated-metadata/metadata.patch"
+
       - name: Require a sync branch owned by this app
+        if: needs.generate.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
           APP_AUTHOR: ${{ steps.app.outputs.app-slug }}[bot]
@@ -126,28 +134,29 @@ jobs:
           jq -e --arg author "$APP_AUTHOR" 'all(.[]; .user.login == $author)' \
             "$RUNNER_TEMP/existing-sync-prs.json"
 
-      - name: Create or update the metadata pull request
-        id: publish
-        uses: peter-evans/create-pull-request@v8
+      - name: Open or update the metadata PR
+        id: pr
+        if: needs.generate.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
           token: ${{ steps.app.outputs.token }}
           base: main
-          commit-message: 'chore(tools): sync latest PyPI release metadata'
-          title: 'chore(tools): sync latest PyPI release metadata'
-          body: 'Automated PyPI release metadata sync.'
-          branch: ${{ env.SYNC_BRANCH }}
+          branch: chore/sync-pypi-release-metadata
           delete-branch: true
+          title: 'chore(tools): sync latest PyPI release metadata'
+          commit-message: 'chore(tools): sync latest PyPI release metadata'
+          body: 'Automated PyPI release metadata sync.'
           add-paths: |
-            tools.json
             README.md
+            tools.json
 
-      - name: Arm squash auto-merge for the verified sync PR
-        if: steps.publish.outputs.pull-request-number != '' && steps.publish.outputs.pull-request-operation != 'closed'
+      - name: Enable squash auto-merge
+        if: steps.pr.outputs.pull-request-number != '' && steps.pr.outputs.pull-request-operation != 'closed'
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
           APP_AUTHOR: ${{ steps.app.outputs.app-slug }}[bot]
-          PR_NUMBER: ${{ steps.publish.outputs.pull-request-number }}
-          EXPECTED_SHA: ${{ steps.publish.outputs.pull-request-head-sha }}
+          PR_NUMBER: ${{ steps.pr.outputs.pull-request-number }}
+          EXPECTED_SHA: ${{ steps.pr.outputs.pull-request-head-sha }}
         shell: bash
         run: |
           gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" > "$RUNNER_TEMP/sync-pr.json"
@@ -161,8 +170,5 @@ jobs:
           gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files" |
             jq -se 'add | length > 0 and all(.[]; .status == "modified" and
               (.filename == "tools.json" or .filename == "README.md"))'
-          gh api "repos/$GITHUB_REPOSITORY/rules/branches/main" |
-            jq -e 'any(.[]; .type == "required_status_checks" and
-              any(.parameters.required_status_checks[]; .context == "Required catalog checks"))'
           gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --auto --squash \
             --match-head-commit "$EXPECTED_SHA"
