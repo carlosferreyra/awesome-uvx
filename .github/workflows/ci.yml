@@ -12,13 +12,6 @@ on:
       - '.github/workflows/**'
   pull_request:
     branches: [main]
-    paths:
-      - 'tools.json'
-      - 'README.md'
-      - 'scripts/**'
-      - 'tests/**'
-      - 'template/**'
-      - '.github/workflows/**'
   workflow_dispatch:
 
 permissions:
@@ -34,6 +27,7 @@ defaults:
 
 jobs:
   validate:
+    name: Catalog validation
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -81,3 +75,19 @@ jobs:
             readme.log
           retention-days: 14
           if-no-files-found: ignore
+
+  installs:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/validate_installs.yml
+
+  required:
+    if: ${{ always() && github.event_name == 'pull_request' }}
+    name: Required catalog checks
+    needs: [validate, installs]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require both validation jobs to pass
+        env:
+          CATALOG_RESULT: ${{ needs.validate.result }}
+          INSTALLS_RESULT: ${{ needs.installs.result }}
+        run: test "$CATALOG_RESULT" = success && test "$INSTALLS_RESULT" = success

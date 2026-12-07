@@ -13,18 +13,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  sync:
-    if: github.ref == 'refs/heads/main'
+  generate:
+    if: github.repository == 'carlosferreyra/awesome-uvx' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    permissions:
-      contents: write
-      pull-requests: write
+    outputs:
+      changed: ${{ steps.patch.outputs.changed }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
         with:
-          ref: main
+          ref: ${{ github.sha }}
+          persist-credentials: false
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.2.0
@@ -47,19 +47,23 @@ jobs:
           uv run scripts/readme.py
           git diff --check -- README.md
 
-      - name: Create pull request if metadata changed
-        id: publish
-        uses: peter-evans/create-pull-request@v8
+      - name: Prepare the validated metadata patch
+        id: patch
+        shell: bash
+        run: |
+          git diff --check -- README.md tools.json
+          git diff --binary -- README.md tools.json > "$RUNNER_TEMP/metadata.patch"
+          if [[ -s "$RUNNER_TEMP/metadata.patch" ]]; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Pass the patch to the publish job
+        if: steps.patch.outputs.changed == 'true'
+        uses: actions/upload-artifact@v7
         with:
-          commit-message: 'chore(tools): sync latest PyPI release metadata'
-          title: 'chore(tools): sync latest PyPI release metadata'
-          body: 'Automated PyPI release metadata sync.'
-          branch: chore/sync-pypi-release-metadata
-          delete-branch: true
-          add-paths: |
-            tools.json
-            README.md
-          reviewers: carlosferreyra
+          name: validated-metadata
+          path: ${{ runner.temp }}/metadata.patch
+          retention-days: 1
 
       - name: Upload failure details
         if: failure()
@@ -72,3 +76,88 @@ jobs:
             README.md
           retention-days: 14
           if-no-files-found: ignore
+
+  publish:
+    needs: generate
+    if: needs.generate.outputs.changed == 'true' && vars.PYPI_SYNC_APP_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SYNC_BRANCH: chore/sync-pypi-release-metadata
+    steps:
+      - name: Checkout the same revision as the generator
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Retrieve the validated patch
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: validated-metadata
+          path: ${{ runner.temp }}/validated-metadata
+
+      - name: Apply the catalog-only patch
+        shell: bash
+        run: |
+          git apply --include=tools.json --include=README.md "$RUNNER_TEMP/validated-metadata/metadata.patch"
+          git diff --check
+          git diff --quiet -- . ':!tools.json' ':!README.md'
+
+      - name: Mint a repository-scoped publish token
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.PYPI_SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.PYPI_SYNC_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Require a sync branch owned by this app
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_AUTHOR: ${{ steps.app.outputs.app-slug }}[bot]
+        shell: bash
+        run: |
+          gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$SYNC_BRANCH" \
+            --state open --json author > "$RUNNER_TEMP/existing-sync-prs.json"
+          jq -e --arg author "$APP_AUTHOR" 'all(.[]; .author.login == $author)' \
+            "$RUNNER_TEMP/existing-sync-prs.json"
+
+      - name: Create or update the metadata pull request
+        id: publish
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ steps.app.outputs.token }}
+          base: main
+          commit-message: 'chore(tools): sync latest PyPI release metadata'
+          title: 'chore(tools): sync latest PyPI release metadata'
+          body: 'Automated PyPI release metadata sync.'
+          branch: ${{ env.SYNC_BRANCH }}
+          delete-branch: true
+          add-paths: |
+            tools.json
+            README.md
+
+      - name: Arm squash auto-merge for the verified sync PR
+        if: steps.publish.outputs.pull-request-number != '' && steps.publish.outputs.pull-request-operation != 'closed'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_AUTHOR: ${{ steps.app.outputs.app-slug }}[bot]
+          PR_NUMBER: ${{ steps.publish.outputs.pull-request-number }}
+          EXPECTED_SHA: ${{ steps.publish.outputs.pull-request-head-sha }}
+        shell: bash
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" > "$RUNNER_TEMP/sync-pr.json"
+          jq -e --arg repo "$GITHUB_REPOSITORY" --arg branch "$SYNC_BRANCH" \
+            --arg author "$APP_AUTHOR" --arg sha "$EXPECTED_SHA" '
+            .state == "open" and (.draft | not) and .user.login == $author and
+            .base.ref == "main" and .head.repo.full_name == $repo and
+            .head.ref == $branch and .head.sha == $sha and
+            (.changed_files >= 1 and .changed_files <= 2)
+          ' "$RUNNER_TEMP/sync-pr.json"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files" |
+            jq -se 'add | length > 0 and all(.[]; .status == "modified" and
+              (.filename == "tools.json" or .filename == "README.md"))'
+          gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --auto --squash \
+            --match-head-commit "$EXPECTED_SHA"
