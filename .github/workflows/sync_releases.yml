@@ -121,9 +121,9 @@ jobs:
           APP_AUTHOR: ${{ steps.app.outputs.app-slug }}[bot]
         shell: bash
         run: |
-          gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$SYNC_BRANCH" \
-            --state open --json author > "$RUNNER_TEMP/existing-sync-prs.json"
-          jq -e --arg author "$APP_AUTHOR" 'all(.[]; .author.login == $author)' \
+          gh api --method GET "repos/$GITHUB_REPOSITORY/pulls" -f state=open -f base=main \
+            -f head="$GITHUB_REPOSITORY_OWNER:$SYNC_BRANCH" > "$RUNNER_TEMP/existing-sync-prs.json"
+          jq -e --arg author "$APP_AUTHOR" 'all(.[]; .user.login == $author)' \
             "$RUNNER_TEMP/existing-sync-prs.json"
 
       - name: Create or update the metadata pull request
