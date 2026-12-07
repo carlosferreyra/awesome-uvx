@@ -38,5 +38,19 @@ class WorkflowShellTests(unittest.TestCase):
                     self.assertIn('permission denied', result.stdout + result.stderr)
 
 
+    def test_required_gate_only_passes_when_both_jobs_succeed(self):
+        command = step_body('ci.yml', 'Require both validation jobs to pass')
+        for catalog, installs in [('success', 'success'), ('failure', 'success'),
+                                  ('success', 'failure'), ('cancelled', 'success'),
+                                  ('success', 'skipped')]:
+            with self.subTest(catalog=catalog, installs=installs):
+                result = subprocess.run(
+                    ['bash', '-eo', 'pipefail', '-c', command],
+                    env=dict(os.environ, CATALOG_RESULT=catalog, INSTALLS_RESULT=installs),
+                    check=False,
+                )
+                self.assertEqual(result.returncode == 0, catalog == installs == 'success')
+
+
 if __name__ == '__main__':
     unittest.main()

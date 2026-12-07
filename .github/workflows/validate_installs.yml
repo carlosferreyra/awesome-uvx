@@ -1,13 +1,7 @@
 name: Validate Installs
 
 on:
-  pull_request:
-    branches: [main]
-    paths:
-      - 'tools.json'
-      - 'scripts/test_clients.py'
-      - 'scripts/diff_tools.py'
-      - '.github/workflows/validate_installs.yml'
+  workflow_call:
   schedule:
     - cron: '0 0 1 * *'
   workflow_dispatch:
@@ -31,6 +25,7 @@ defaults:
 
 jobs:
   validate:
+    name: Install validation
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

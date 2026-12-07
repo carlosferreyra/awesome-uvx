@@ -12,13 +12,6 @@ on:
       - '.github/workflows/**'
   pull_request:
     branches: [main]
-    paths:
-      - 'tools.json'
-      - 'README.md'
-      - 'scripts/**'
-      - 'tests/**'
-      - 'template/**'
-      - '.github/workflows/**'
   workflow_dispatch:
 
 permissions:
@@ -34,6 +27,7 @@ defaults:
 
 jobs:
   validate:
+    name: Catalog validation
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -42,6 +36,14 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+
+      - name: Enforce the sync pull request file allowlist
+        if: github.event_name == 'pull_request' && github.head_ref == 'chore/sync-pypi-release-metadata' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --name-status --no-renames "$BASE_SHA" HEAD |
+            awk -F '\t' 'NF != 2 || $1 != "M" || ($2 != "tools.json" && $2 != "README.md") { bad = 1 } END { exit bad || NR == 0 }'
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.2.0
@@ -81,3 +83,19 @@ jobs:
             readme.log
           retention-days: 14
           if-no-files-found: ignore
+
+  installs:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/validate_installs.yml
+
+  required:
+    if: ${{ always() && github.event_name == 'pull_request' }}
+    name: Required catalog checks
+    needs: [validate, installs]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require both validation jobs to pass
+        env:
+          CATALOG_RESULT: ${{ needs.validate.result }}
+          INSTALLS_RESULT: ${{ needs.installs.result }}
+        run: test "$CATALOG_RESULT" = success && test "$INSTALLS_RESULT" = success
