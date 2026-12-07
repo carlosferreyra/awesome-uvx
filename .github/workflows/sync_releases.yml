@@ -80,6 +80,7 @@ jobs:
   publish:
     needs: generate
     if: needs.generate.outputs.changed == 'true' && vars.PYPI_SYNC_APP_CLIENT_ID != ''
+    environment: pypi-sync-publish
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -110,6 +111,7 @@ jobs:
         with:
           client-id: ${{ vars.PYPI_SYNC_APP_CLIENT_ID }}
           private-key: ${{ secrets.PYPI_SYNC_APP_PRIVATE_KEY }}
+          repositories: awesome-uvx
           permission-contents: write
           permission-pull-requests: write
 
