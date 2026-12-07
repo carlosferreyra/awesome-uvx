@@ -67,8 +67,8 @@
               "description": "Show the in-progress issue, the next ready issue and the latest result per repo"
             }
           ],
-          "version": "0.7.76",
-          "last_release": "2026-11-30"
+          "version": "0.7.81",
+          "last_release": "2026-12-07"
         },
         "rote-cli": {
           "description": "Compile an AI agent skill into a typed, deterministic pipeline with per-step tests",
@@ -152,8 +152,8 @@
               "cmd": "uvx --from jello jello --help"
             }
           ],
-          "version": "1.6.1",
-          "last_release": "2025-05-30"
+          "version": "2.1.0",
+          "last_release": "2026-12-06"
         },
         "visidata": {
           "description": "Interactive multitool for exploring, analyzing, and converting datasets in the terminal",
@@ -233,8 +233,8 @@
           "execs": [
             "mycli"
           ],
-          "version": "2.32.2",
-          "last_release": "2026-11-28"
+          "version": "2.33.0",
+          "last_release": "2026-12-05"
         },
         "peewee": {
           "description": "Generate Peewee model code by introspecting existing databases",
@@ -271,8 +271,8 @@
               "cmd": "uvx --from sqlfluff sqlfluff lint --dialect sqlite query.sql"
             }
           ],
-          "version": "4.5.0",
-          "last_release": "2026-10-30"
+          "version": "4.6.0",
+          "last_release": "2026-12-03"
         },
         "sqlite-utils": {
           "description": "Python CLI utility and library for manipulating SQLite databases",
@@ -473,8 +473,8 @@
               "description": "Convert a document with optional format dependencies installed"
             }
           ],
-          "version": "0.1.9",
-          "last_release": "2026-10-21"
+          "version": "0.1.10",
+          "last_release": "2026-12-03"
         },
         "ocrmypdf": {
           "description": "Add a searchable OCR text layer to scanned PDF files",
@@ -487,8 +487,8 @@
               "cmd": "uvx --from ocrmypdf ocrmypdf scanned.pdf searchable.pdf"
             }
           ],
-          "version": "17.14.2",
-          "last_release": "2026-11-16"
+          "version": "17.15.1",
+          "last_release": "2026-12-06"
         },
         "textract": {
           "description": "Extract text from various document formats",
@@ -579,8 +579,8 @@
               "description": "Create a new Django project scaffold"
             }
           ],
-          "version": "6.1.3",
-          "last_release": "2026-11-03"
+          "version": "6.1.4",
+          "last_release": "2026-12-02"
         },
         "fastapi[standard]": {
           "description": "Modern, fast web framework for building APIs",
@@ -588,8 +588,8 @@
           "execs": [
             "fastapi"
           ],
-          "version": "0.165.0",
-          "last_release": "2026-11-18"
+          "version": "0.165.2",
+          "last_release": "2026-12-05"
         },
         "flask": {
           "description": "Lightweight WSGI web application framework",
@@ -606,8 +606,8 @@
           "execs": [
             "uvicorn"
           ],
-          "version": "0.55.0",
-          "last_release": "2026-11-28"
+          "version": "0.56.0",
+          "last_release": "2026-12-07"
         }
       }
     },
@@ -621,8 +621,8 @@
           "execs": [
             "black"
           ],
-          "version": "26.10.1",
-          "last_release": "2026-10-10"
+          "version": "26.12.0",
+          "last_release": "2026-12-06"
         },
         "coverage": {
           "description": "Code coverage measurement",
@@ -714,8 +714,8 @@
             "schemathesis",
             "st"
           ],
-          "version": "4.34.4",
-          "last_release": "2026-11-27"
+          "version": "4.35.2",
+          "last_release": "2026-12-07"
         },
         "tavern": {
           "description": "pytest plugin, command-line tool, and Python library for automated testing of APIs",
@@ -732,8 +732,8 @@
           "execs": [
             "tox"
           ],
-          "version": "4.67.17",
-          "last_release": "2026-11-28"
+          "version": "4.67.21",
+          "last_release": "2026-12-05"
         },
         "ty": {
           "description": "An extremely fast Python type checker and language server",
@@ -741,8 +741,8 @@
           "execs": [
             "ty"
           ],
-          "version": "0.0.114",
-          "last_release": "2026-11-30"
+          "version": "1.2.0",
+          "last_release": "2026-12-05"
         },
         "vulture": {
           "description": "Find unused code in Python projects",
@@ -824,8 +824,8 @@
               "cmd": "uvx --from bump-my-version bump-my-version --help"
             }
           ],
-          "version": "1.8.4",
-          "last_release": "2026-11-26"
+          "version": "1.8.7",
+          "last_release": "2026-12-01"
         },
         "commitizen": {
           "description": "Standardize commit messages, version bumps, and changelogs",
@@ -848,8 +848,8 @@
           "execs": [
             "pipx"
           ],
-          "version": "1.19.2",
-          "last_release": "2026-11-28"
+          "version": "1.19.3",
+          "last_release": "2026-12-06"
         },
         "poetry": {
           "description": "Python packaging and dependency management",
@@ -923,8 +923,8 @@
           "execs": [
             "uv"
           ],
-          "version": "0.13.10",
-          "last_release": "2026-11-24"
+          "version": "0.13.13",
+          "last_release": "2026-12-04"
         },
         "uv-upsync": {
           "description": "uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml",
@@ -946,8 +946,8 @@
               "cmd": "uvx wheelgap numpy psycopg2 -p 3.13 -t linux-aarch64,musl-x86_64"
             }
           ],
-          "version": "0.15.0",
-          "last_release": "2026-11-30"
+          "version": "0.19.0",
+          "last_release": "2026-12-06"
         }
       }
     },
@@ -1001,8 +1001,8 @@
               "description": "Grade every device seen in an existing packet capture, no root needed"
             }
           ],
-          "version": "0.1.26",
-          "last_release": "2026-11-24"
+          "version": "0.1.39",
+          "last_release": "2026-12-06"
         },
         "pip-audit": {
           "description": "Audit Python dependencies for known vulnerabilities",
@@ -1033,8 +1033,8 @@
           "execs": [
             "sqlmap"
           ],
-          "version": "1.10.11",
-          "last_release": "2026-10-30"
+          "version": "1.10.12",
+          "last_release": "2026-12-03"
         },
         "uncompyle6": {
           "description": "Native Python cross-version decompiler that translates Python bytecode back into equivalent Python source code",
@@ -1078,8 +1078,8 @@
               "description": "Check the installed Ansible community version"
             }
           ],
-          "version": "15.0.0",
-          "last_release": "2026-11-17"
+          "version": "15.1.0",
+          "last_release": "2026-12-01"
         },
         "awscli": {
           "description": "Official command-line interface for Amazon Web Services",
@@ -1105,8 +1105,8 @@
           "execs": [
             "glances"
           ],
-          "version": "4.5.9",
-          "last_release": "2026-11-07"
+          "version": "5.0.0",
+          "last_release": "2026-12-05"
         },
         "platformio": {
           "description": "Open source ecosystem for IoT development with cross-platform IDE and unified debugger",
@@ -1158,8 +1158,8 @@
           "execs": [
             "prefect"
           ],
-          "version": "3.9.5",
-          "last_release": "2026-11-24"
+          "version": "3.9.6",
+          "last_release": "2026-11-30"
         },
         "rq": {
           "description": "Simple job queues for Python",
@@ -1192,8 +1192,8 @@
               "description": "List your tools from the terminal"
             }
           ],
-          "version": "0.22.2",
-          "last_release": "2026-11-23"
+          "version": "0.23.1",
+          "last_release": "2026-11-26"
         }
       }
     },
@@ -1342,8 +1342,8 @@
               "description": "Extract audio as MP3; requires external ffmpeg and ffprobe binaries. Site support may also require a supported JavaScript runtime and yt-dlp-ejs"
             }
           ],
-          "version": "2026.11.23",
-          "last_release": "2026-11-23"
+          "version": "2026.12.6",
+          "last_release": "2026-12-06"
         }
       }
     },
@@ -1357,8 +1357,8 @@
           "execs": [
             "faker"
           ],
-          "version": "40.63.0",
-          "last_release": "2026-11-20"
+          "version": "40.69.0",
+          "last_release": "2026-12-02"
         },
         "howdoi": {
           "description": "Instant coding answers via the command line",
