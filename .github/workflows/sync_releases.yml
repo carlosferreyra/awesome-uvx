@@ -159,5 +159,8 @@ jobs:
           gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files" |
             jq -se 'add | length > 0 and all(.[]; .status == "modified" and
               (.filename == "tools.json" or .filename == "README.md"))'
+          gh api "repos/$GITHUB_REPOSITORY/rules/branches/main" |
+            jq -e 'any(.[]; .type == "required_status_checks" and
+              any(.parameters.required_status_checks[]; .context == "Required catalog checks"))'
           gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --auto --squash \
             --match-head-commit "$EXPECTED_SHA"
