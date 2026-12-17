@@ -127,6 +127,25 @@
           "version": "2.2.0",
           "last_release": "2025-12-15"
         },
+        "genokeeper": {
+          "description": "Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device",
+          "url": "https://github.com/genokeeper/genokeeper",
+          "execs": [
+            "genokeeper"
+          ],
+          "examples": [
+            {
+              "cmd": "uvx --python 3.14 --from genokeeper genokeeper demo",
+              "description": "Download the published findings of the public reference sample HG002 (about 680 MB) and write their dashboard; no genome of your own needed"
+            },
+            {
+              "cmd": "uvx --python 3.14 --from genokeeper genokeeper --help",
+              "description": "Requires Python 3.14; every release declares requires-python >=3.14"
+            }
+          ],
+          "version": "0.3.1",
+          "last_release": "2026-12-17"
+        },
         "jc": {
           "description": "Convert command output and file formats to structured JSON",
           "url": "https://github.com/kellyjonbrazil/jc",

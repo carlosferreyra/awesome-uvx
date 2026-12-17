@@ -25,13 +25,13 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 <a href="https://github.com/carlosferreyra/awesome-bunx">awesome-bunx</a> and
 <a href="https://github.com/carlosferreyra/awesome-cargo-install">awesome-cargo-install</a>.
 
-**112 tools across 18 categories.**
+**113 tools across 18 categories.**
 
 ## Contents
 
 
 - [AI & Machine Learning](#ai-and-machine-learning) (6)
-- [Data Processing & Exploration](#data-processing-and-exploration) (4)
+- [Data Processing & Exploration](#data-processing-and-exploration) (5)
 - [Database & SQL Tools](#database-and-sql-tools) (11)
 - [Development Tools](#development-tools) (7)
 - [Documentation](#documentation) (3)
@@ -130,6 +130,7 @@ uvx --from rote-cli rote compile ./my-skill --runtime python --out ./build
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
 | [csvkit](https://csvkit.readthedocs.io/) | Suite of command-line tools for CSV files | `csvclean`, `csvcut`, `csvformat`, `csvgrep`, `csvjoin`, `csvjson`, `csvlook`, `csvpy`, `csvsort`, `csvsql`, `csvstack`, `csvstat`, `in2csv`, `sql2csv` | 2.2.0<br>2025-12-15 |
+| [genokeeper](https://github.com/genokeeper/genokeeper) | Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device | `genokeeper` | 0.3.1<br>2026-12-17 |
 | [jc](https://github.com/kellyjonbrazil/jc) | Convert command output and file formats to structured JSON | `jc` | 1.26.3<br>2026-11-29 |
 | [jello](https://github.com/kellyjonbrazil/jello) | Filter JSON and JSON Lines using Python expressions | `jello` | 2.1.0<br>2026-12-06 |
 | [visidata](https://github.com/saulpw/visidata) | Interactive multitool for exploring, analyzing, and converting datasets in the terminal | `vd`, `visidata` | 3.5<br>2026-10-28 |
@@ -148,6 +149,24 @@ Extract columns 1 and 3 from a CSV file
 
 ```sh
 uvx --from csvkit csvcut -c 1,3 data.csv
+```
+
+</details>
+
+
+<details>
+<summary>genokeeper examples</summary>
+
+Download the published findings of the public reference sample HG002 (about 680 MB) and write their dashboard; no genome of your own needed
+
+```sh
+uvx --python 3.14 --from genokeeper genokeeper demo
+```
+
+Requires Python 3.14; every release declares requires-python >=3.14
+
+```sh
+uvx --python 3.14 --from genokeeper genokeeper --help
 ```
 
 </details>
