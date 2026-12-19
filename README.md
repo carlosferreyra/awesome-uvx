@@ -59,8 +59,8 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 | [aider-chat](https://github.com/Aider-AI/aider) | AI pair programming in your terminal | `aider` | 0.86.2<br>2026-02-12 |
 | [dvc](https://github.com/iterative/dvc) | Command-line tool for version control over data used in machine learning projects | `dvc` | 3.67.1<br>2026-03-31 |
 | [llm](https://llm.datasette.io/) | Run prompts and conversations with hosted or local language models | `llm` | 0.38<br>2026-11-17 |
-| [mlflow](https://github.com/mlflow/mlflow) | Open source platform for managing the end-to-end machine learning lifecycle | `mlflow` | 3.18.0<br>2026-11-03 |
-| [orbi-cli](https://github.com/orbi-build/orbi) | Run a self-hosted coding agent on GitHub issues: label one ai-ready and it writes the code, opens a PR, reviews it in a separate session, merges, and tags a release | `orbi` | 0.7.82<br>2026-12-07 |
+| [mlflow](https://github.com/mlflow/mlflow) | Open source platform for managing the end-to-end machine learning lifecycle | `mlflow` | 3.18.1<br>2026-12-09 |
+| [orbi-cli](https://github.com/orbi-build/orbi) | Run a self-hosted coding agent on GitHub issues: label one ai-ready and it writes the code, opens a PR, reviews it in a separate session, merges, and tags a release | `orbi` | 0.7.90<br>2026-12-10 |
 | [rote-cli](https://github.com/trevhud/rote) | Compile an AI agent skill into a typed, deterministic pipeline with per-step tests | `rote` | 0.19.4<br>2026-10-30 |
 
 
@@ -133,7 +133,7 @@ uvx --from rote-cli rote compile ./my-skill --runtime python --out ./build
 | [genokeeper](https://github.com/genokeeper/genokeeper) | Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device | `genokeeper` | 0.3.1<br>2026-12-17 |
 | [jc](https://github.com/kellyjonbrazil/jc) | Convert command output and file formats to structured JSON | `jc` | 1.26.3<br>2026-11-29 |
 | [jello](https://github.com/kellyjonbrazil/jello) | Filter JSON and JSON Lines using Python expressions | `jello` | 2.1.0<br>2026-12-06 |
-| [visidata](https://github.com/saulpw/visidata) | Interactive multitool for exploring, analyzing, and converting datasets in the terminal | `vd`, `visidata` | 3.5<br>2026-10-28 |
+| [visidata](https://github.com/saulpw/visidata) | Interactive multitool for exploring, analyzing, and converting datasets in the terminal | `vd`, `visidata` | 3.5.1<br>2026-12-14 |
 
 
 <details>
@@ -211,16 +211,16 @@ uvx --from visidata vd data.csv
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [datasette](https://datasette.io/) | Explore and publish SQLite databases through a web interface | `datasette` | 0.65.6<br>2026-11-15 |
+| [datasette](https://datasette.io/) | Explore and publish SQLite databases through a web interface | `datasette` | 0.65.7<br>2026-12-08 |
 | [fake2db](https://github.com/emirozer/fake2db) | Fake2db is a fake database generator for testing purposes. | `fake2db` | 0.5.4<br>2018-02-09 |
 | [harlequin](https://github.com/tconbeer/harlequin) | The SQL IDE for your terminal. A TUI for DuckDB, SQLite, Postgres, and more | `harlequin` | 2.18.0<br>2026-11-25 |
 | [iredis](https://github.com/laixintao/iredis) | Iredis is a Redis terminal client with auto-completion and syntax highlighting. | `iredis` | 1.16.1<br>2026-03-27 |
 | [litecli](https://litecli.com/) | Litecli is a command line interface for SQLite with auto-completion and syntax highlighting. | `litecli` | 1.17.1<br>2026-01-31 |
-| [mycli](https://www.mycli.net/) | Mycli is a command line interface for MySQL with auto-completion and syntax highlighting. | `mycli` | 2.33.0<br>2026-12-05 |
+| [mycli](https://www.mycli.net/) | Mycli is a command line interface for MySQL with auto-completion and syntax highlighting. | `mycli` | 2.33.2<br>2026-12-12 |
 | [peewee](http://docs.peewee-orm.com/) | Generate Peewee model code by introspecting existing databases | `pwiz` | 4.5.3<br>2026-10-07 |
 | [pgcli](https://www.pgcli.com/) | Pgcli is a command line interface for PostgreSQL with auto-completion and syntax highlighting. | `pgcli` | 4.7.1<br>2026-09-20 |
 | [sqlfluff](https://www.sqlfluff.com/) | Lint and format SQL across multiple dialects | `sqlfluff` | 4.6.0<br>2026-12-03 |
-| [sqlite-utils](https://github.com/simonw/sqlite-utils) | Python CLI utility and library for manipulating SQLite databases | `sqlite-utils` | 4.2.2<br>2026-11-29 |
+| [sqlite-utils](https://github.com/simonw/sqlite-utils) | Python CLI utility and library for manipulating SQLite databases | `sqlite-utils` | 4.4<br>2026-12-14 |
 | [sqlparse](https://github.com/andialbrecht/sqlparse) | Sqlparse is a non-validating SQL parser for Python. | `sqlformat` | 0.6.1<br>2026-11-01 |
 
 
@@ -428,9 +428,9 @@ uvx --python 3.13 --from posting posting
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
 | [django](https://www.djangoproject.com/) | High-level Python web framework | `django-admin` | 6.1.4<br>2026-12-02 |
-| [fastapi[standard]](https://fastapi.tiangolo.com/) | Modern, fast web framework for building APIs | `fastapi` | 0.165.2<br>2026-12-05 |
+| [fastapi[standard]](https://fastapi.tiangolo.com/) | Modern, fast web framework for building APIs | `fastapi` | 0.168.1<br>2026-12-14 |
 | [flask](https://flask.palletsprojects.com/) | Lightweight WSGI web application framework | `flask` | 3.1.3<br>2026-02-19 |
-| [uvicorn](https://www.uvicorn.org/) | Lightning-fast ASGI server | `uvicorn` | 0.56.0<br>2026-12-07 |
+| [uvicorn](https://www.uvicorn.org/) | Lightning-fast ASGI server | `uvicorn` | 0.57.0<br>2026-12-14 |
 
 
 <details>
@@ -461,11 +461,11 @@ uvx --from django django-admin startproject myproject
 | [pre-commit](https://github.com/pre-commit/pre-commit) | Framework for managing and maintaining multi-language git hooks | `pre-commit` | 4.7.0<br>2026-10-12 |
 | [pyright](https://github.com/microsoft/pyright) | Static type checker for Python | `pyright`, `pyright-langserver`, `pyright-python`, `pyright-python-langserver` | 1.1.414<br>2026-09-10 |
 | [pytest](https://docs.pytest.org/) | Testing framework | `pytest`, `py.test` | 9.2.0<br>2026-10-27 |
-| [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter | `ruff` | 0.17.6<br>2026-11-19 |
-| [schemathesis](https://schemathesis.readthedocs.io/) | Property-based testing for APIs | `schemathesis`, `st` | 4.35.2<br>2026-12-07 |
+| [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter | `ruff` | 0.17.7<br>2026-12-10 |
+| [schemathesis](https://schemathesis.readthedocs.io/) | Property-based testing for APIs | `schemathesis`, `st` | 4.36.1<br>2026-12-14 |
 | [tavern](https://github.com/taverntesting/tavern) | pytest plugin, command-line tool, and Python library for automated testing of APIs | `tavern-ci` | 3.7.2<br>2026-10-28 |
-| [tox](https://tox.wiki/) | Automate and standardize testing | `tox` | 4.67.21<br>2026-12-05 |
-| [ty](https://github.com/astral-sh/ty) | An extremely fast Python type checker and language server | `ty` | 1.2.0<br>2026-12-05 |
+| [tox](https://tox.wiki/) | Automate and standardize testing | `tox` | 4.69.1<br>2026-12-15 |
+| [ty](https://github.com/astral-sh/ty) | An extremely fast Python type checker and language server | `ty` | 1.4.0<br>2026-12-10 |
 | [vulture](https://github.com/jendrikseipp/vulture) | Find unused code in Python projects | `vulture` | 2.16<br>2026-03-25 |
 
 
@@ -539,16 +539,16 @@ uvx --from scalene scalene script.py
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [bump-my-version](https://callowayproject.github.io/bump-my-version/) | Update version numbers across project files | `bump-my-version` | 1.8.7<br>2026-12-01 |
+| [bump-my-version](https://callowayproject.github.io/bump-my-version/) | Update version numbers across project files | `bump-my-version` | 1.8.8<br>2026-12-12 |
 | [commitizen](https://commitizen-tools.github.io/commitizen/) | Standardize commit messages, version bumps, and changelogs | `cz`, `git-cz` | 4.20.1<br>2026-11-24 |
-| [pipx](https://pypa.github.io/pipx/) | Install and run Python applications in isolated environments | `pipx` | 1.19.3<br>2026-12-06 |
-| [poetry](https://python-poetry.org/) | Python packaging and dependency management | `poetry` | 2.5.2<br>2026-11-21 |
+| [pipx](https://pypa.github.io/pipx/) | Install and run Python applications in isolated environments | `pipx` | 1.21.5<br>2026-12-15 |
+| [poetry](https://python-poetry.org/) | Python packaging and dependency management | `poetry` | 2.5.3<br>2026-12-08 |
 | [py2app](https://py2app.readthedocs.io/) | Create standalone Mac OS X applications | `py2applet` | 0.28.10<br>2026-02-13 |
 | [pyarmor](https://pyarmor.dashingsoft.com/) | Tool for obfuscating Python scripts | `pyarmor`, `pyarmor-7`, `pyarmor-8`, `pyarmor-auth` | 9.3.1<br>2026-11-23 |
 | [pyinstaller](https://www.pyinstaller.org/) | Convert Python programs into stand-alone executables | `pyi-archive_viewer`, `pyi-bindepend`, `pyi-grab_version`, `pyi-makespec`, `pyi-set_version`, `pyinstaller` | 6.22.3<br>2026-09-12 |
 | [shiv](https://github.com/linkedin/shiv) | Build fully self-contained Python zipapps | `shiv`, `shiv-info` | 1.0.8<br>2024-11-01 |
-| [uv](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | `uv` | 0.13.13<br>2026-12-04 |
-| [uv-upsync](https://github.com/pivoshenko/uv-upsync) | uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml | `uv-upsync` | 2.4.4<br>2026-11-28 |
+| [uv](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | `uv` | 0.13.15<br>2026-12-12 |
+| [uv-upsync](https://github.com/pivoshenko/uv-upsync) | uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml | `uv-upsync` | 2.5.1<br>2026-12-13 |
 | [wheelgap](https://github.com/wheelgap/wheelgap) | Find dependencies in a lockfile that have no prebuilt wheel for your target platform (ARM, Alpine, Windows ARM, free-threaded Python) | `wheelgap` | 0.19.0<br>2026-12-06 |
 
 
@@ -616,7 +616,7 @@ uvx wheelgap numpy psycopg2 -p 3.13 -t linux-aarch64,musl-x86_64
 | [bandit](https://bandit.readthedocs.io/) | Scan Python source code for common security issues | `bandit`, `bandit-baseline`, `bandit-config-generator` | 1.9.4<br>2026-02-25 |
 | [detect-secrets](https://github.com/Yelp/detect-secrets) | Enterprise-friendly CLI for auditing, detecting, and preventing secrets in code | `detect-secrets` | 1.5.0<br>2024-05-06 |
 | [fsociety](https://github.com/fsociety-team/fsociety) | Modular penetration testing framework | `fsociety` | 3.2.9<br>2023-06-16 |
-| [iotaudit](https://github.com/emirmrkaljevic/iotaudit) | Audit your own smart home devices: who they talk to, unencrypted traffic, open ports, default passwords, known CVEs and UPnP port forwards, with an A to F grade and an HTML report | `iotaudit` | 0.1.39<br>2026-12-06 |
+| [iotaudit](https://github.com/emirmrkaljevic/iotaudit) | Audit your own smart home devices: who they talk to, unencrypted traffic, open ports, default passwords, known CVEs and UPnP port forwards, with an A to F grade and an HTML report | `iotaudit` | 0.1.44<br>2026-12-12 |
 | [pip-audit](https://github.com/pypa/pip-audit) | Audit Python dependencies for known vulnerabilities | `pip-audit` | 2.10.1<br>2026-06-10 |
 | [scapy](https://scapy.net/) | Packet manipulation program | `scapy` | 2.8.0<br>2026-10-02 |
 | [sqlmap](https://sqlmap.org/) | Automatic SQL injection and database takeover tool | `sqlmap` | 1.10.12<br>2026-12-03 |
@@ -704,8 +704,8 @@ uvx --from ansible ansible-community --version
 | [celery](https://docs.celeryq.dev/) | Distributed task queue | `celery` | 5.7.0<br>2026-11-05 |
 | [invoke](https://github.com/pyinvoke/invoke) | Tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks | `invoke`, `inv` | 3.0.3<br>2026-04-07 |
 | [plan](https://github.com/fengsp/plan) | Crontab file manager | `plan-quickstart` | 0.5<br>2015-02-16 |
-| [prefect](https://www.prefect.io/) | Workflow management system | `prefect` | 3.9.6<br>2026-11-30 |
-| [rq](https://python-rq.org/) | Simple job queues for Python | `rq`, `rqinfo`, `rqworker` | 3.0.1<br>2026-11-28 |
+| [prefect](https://www.prefect.io/) | Workflow management system | `prefect` | 3.9.8<br>2026-12-10 |
+| [rq](https://python-rq.org/) | Simple job queues for Python | `rq`, `rqinfo`, `rqworker` | 3.1.0<br>2026-12-10 |
 | [trapyze](https://kapistyn.github.io/trapyze/) | Desktop launcher and scheduler for Python scripts, with a settings window per script, plans, a key vault and run history | `trapyze` | 0.23.1<br>2026-11-26 |
 
 
@@ -818,7 +818,7 @@ uvx tmuxp load mysession.yaml
 |:-----|:------------|:--------------|:--------------|
 | [streamlink](https://github.com/streamlink/streamlink) | CLI utility that pipes video streams from various services into a video player | `streamlink` | 8.6.3<br>2026-10-29 |
 | [youtube-dl](https://youtube-dl.org/) | Download videos from YouTube and other video sites | `youtube-dl` | 2021.12.17<br>2021-12-16 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Feature-rich audio/video downloader supporting thousands of sites — actively maintained fork of youtube-dl | `yt-dlp` | 2026.12.6<br>2026-12-06 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Feature-rich audio/video downloader supporting thousands of sites — actively maintained fork of youtube-dl | `yt-dlp` | 2026.12.12<br>2026-12-13 |
 
 
 <details>
