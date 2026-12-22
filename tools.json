@@ -416,6 +416,21 @@
           "version": "3.11.4",
           "last_release": "2026-11-25"
         },
+        "packready": {
+          "description": "Check documentation folders for missing linked files and images before going offline",
+          "url": "https://github.com/Foxy9795/packready",
+          "execs": [
+            "packready"
+          ],
+          "examples": [
+            {
+              "cmd": "uvx packready scan --sample",
+              "description": "Inspect a bundled field guide with broken references"
+            }
+          ],
+          "version": "0.4.0",
+          "last_release": "2026-12-19"
+        },
         "pdoc": {
           "description": "Auto-generate API documentation for Python projects",
           "url": "https://pdoc.dev/",

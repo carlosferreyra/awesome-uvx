@@ -25,7 +25,7 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 <a href="https://github.com/carlosferreyra/awesome-bunx">awesome-bunx</a> and
 <a href="https://github.com/carlosferreyra/awesome-cargo-install">awesome-cargo-install</a>.
 
-**113 tools across 18 categories.**
+**114 tools across 18 categories.**
 
 ## Contents
 
@@ -34,7 +34,7 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 - [Data Processing & Exploration](#data-processing-and-exploration) (5)
 - [Database & SQL Tools](#database-and-sql-tools) (11)
 - [Development Tools](#development-tools) (7)
-- [Documentation](#documentation) (3)
+- [Documentation](#documentation) (4)
 - [Documents & Conversion](#documents-and-conversion) (6)
 - [HTTP & API Tools](#http-and-api-tools) (4)
 - [Web Frameworks & Servers](#web-frameworks-and-servers) (4)
@@ -304,6 +304,7 @@ uvx --from jupyter-core jupyter --paths
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
 | [markdown](https://python-markdown.github.io/) | Python implementation of Markdown | `markdown_py` | 3.11.4<br>2026-11-25 |
+| [packready](https://github.com/Foxy9795/packready) | Check documentation folders for missing linked files and images before going offline | `packready` | 0.4.0<br>2026-12-19 |
 | [pdoc](https://pdoc.dev/) | Auto-generate API documentation for Python projects | `pdoc` | 16.0.0<br>2025-10-27 |
 | [sphinx](https://www.sphinx-doc.org/) | Build project and API documentation in multiple output formats | `sphinx-apidoc`, `sphinx-autogen`, `sphinx-build`, `sphinx-quickstart` | 9.2.0<br>2026-10-21 |
 
@@ -315,6 +316,18 @@ Convert a Markdown file to HTML
 
 ```sh
 uvx --from markdown markdown_py README.md > README.html
+```
+
+</details>
+
+
+<details>
+<summary>packready examples</summary>
+
+Inspect a bundled field guide with broken references
+
+```sh
+uvx packready scan --sample
 ```
 
 </details>
