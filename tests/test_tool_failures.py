@@ -14,7 +14,7 @@ SCRIPT = [str(ROOT / 'scripts/test_clients.py')]
 
 
 class ToolFailureTests(unittest.TestCase):
-    def probe(self, behavior):
+    def probe(self, behavior, package='fixture'):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for name in ['uv', 'bun']:
@@ -27,10 +27,21 @@ class ToolFailureTests(unittest.TestCase):
                 binary.chmod(0o755)
             report = root / 'report.json'
             result = subprocess.run([RUNNER, *SCRIPT, '--tools',
-                json.dumps([{'package': 'fixture', 'execs': ['fixture']}]), '--output', str(report)],
+                json.dumps([{'package': package, 'execs': ['fixture']}]), '--output', str(report)],
                 cwd=root, env=dict(os.environ, PATH=str(root) + os.pathsep + os.environ['PATH']),
                 capture_output=True, text=True)
             return result, json.loads(report.read_text()) if report.exists() else []
+
+    def test_only_aider_uses_catalog_python_for_both_probes(self):
+        for package in ('aider-chat', 'fixture'):
+            result, report = self.probe('exit 1\n', package)
+            self.assertEqual(result.returncode, 1)
+            details = report[0]['details']
+            if package == 'aider-chat':
+                self.assertIn('uv tool install --force --python 3.12 aider-chat', details)
+                self.assertIn('uvx --python 3.12 --from aider-chat', details)
+            else:
+                self.assertNotIn('--python', details)
 
     def test_permission_denied_is_a_failure_with_original_diagnostics(self):
         result, report = self.probe('echo "HTTP 403 Forbidden" >&2\nexit 1\n')
