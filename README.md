@@ -304,7 +304,7 @@ uvx --from jupyter-core jupyter --paths
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
 | [markdown](https://python-markdown.github.io/) | Python implementation of Markdown | `markdown_py` | 3.11.4<br>2026-11-25 |
-| [packready](https://github.com/Foxy9795/packready) | Check documentation folders for missing linked files and images before going offline | `packready` | 0.3.1<br>2026-12-19 |
+| [packready](https://github.com/Foxy9795/packready) | Check documentation folders for missing linked files and images before going offline | `packready` | 0.4.0<br>2026-12-19 |
 | [pdoc](https://pdoc.dev/) | Auto-generate API documentation for Python projects | `pdoc` | 16.0.0<br>2025-10-27 |
 | [sphinx](https://www.sphinx-doc.org/) | Build project and API documentation in multiple output formats | `sphinx-apidoc`, `sphinx-autogen`, `sphinx-build`, `sphinx-quickstart` | 9.2.0<br>2026-10-21 |
 
