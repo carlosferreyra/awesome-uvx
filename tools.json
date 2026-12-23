@@ -40,7 +40,7 @@
             "first_release": "2017-05-05",
             "downloads": 1895803,
             "license": "Apache-2.0",
-            "stars": 16069,
+            "stars": 16070,
             "contributors": 337,
             "open_prs": 61,
             "labels": []
@@ -83,7 +83,7 @@
             "license": "Apache-2.0",
             "stars": 29375,
             "contributors": 1321,
-            "open_prs": 280,
+            "open_prs": 281,
             "labels": []
           }
         },
@@ -108,7 +108,7 @@
           "metrics": {
             "first_release": "2026-09-15",
             "downloads": 5835,
-            "license": "AGPL-3.0",
+            "license": "AGPL-3.0-only OR LicenseRef-Sustainable-Use-1.0",
             "stars": 273,
             "contributors": 22,
             "open_prs": 0,
@@ -186,7 +186,7 @@
             "license": "MIT",
             "stars": 6424,
             "contributors": 125,
-            "open_prs": 50,
+            "open_prs": 51,
             "labels": [
               "Quiet"
             ]
@@ -213,7 +213,7 @@
           "metrics": {
             "first_release": "2026-11-11",
             "downloads": 268,
-            "license": "AGPL-3.0",
+            "license": "AGPL-3.0-or-later",
             "stars": 3,
             "contributors": 3,
             "open_prs": 3,
@@ -515,7 +515,7 @@
             "first_release": "2012-04-20",
             "downloads": 130400978,
             "license": "BSD-3-Clause",
-            "stars": 4023,
+            "stars": 4022,
             "contributors": 129,
             "open_prs": 0,
             "labels": []
@@ -639,6 +639,7 @@
           "metrics": {
             "first_release": "2009-06-09",
             "downloads": 650435,
+            "license": "MIT",
             "stars": 3258,
             "contributors": 107,
             "open_prs": 22,
@@ -758,6 +759,7 @@
           "metrics": {
             "first_release": "2008-03-21",
             "downloads": 20450885,
+            "license": "BSD-2-Clause",
             "stars": 8131,
             "contributors": 921,
             "open_prs": 365,
@@ -782,7 +784,7 @@
             "first_release": "2020-04-23",
             "downloads": 2052066,
             "license": "Apache-2.0",
-            "stars": 30240,
+            "stars": 30241,
             "contributors": 131,
             "open_prs": 77,
             "labels": [
@@ -801,7 +803,7 @@
           "metrics": {
             "first_release": "2008-12-14",
             "downloads": 15793313,
-            "license": "GPL-3.0",
+            "license": "GPL-3.0-or-later",
             "stars": 2179,
             "contributors": 82,
             "open_prs": 58,
@@ -849,7 +851,7 @@
             "first_release": "2024-11-13",
             "downloads": 37217155,
             "license": "MIT",
-            "stars": 203846,
+            "stars": 203850,
             "contributors": 136,
             "open_prs": 611,
             "labels": []
@@ -872,7 +874,7 @@
             "first_release": "2015-08-22",
             "downloads": 1252248,
             "license": "MPL-2.0",
-            "stars": 35599,
+            "stars": 35600,
             "contributors": 147,
             "open_prs": 15,
             "labels": []
@@ -948,7 +950,7 @@
             "first_release": "2012-04-09",
             "downloads": 3988179,
             "license": "MIT",
-            "stars": 47882,
+            "stars": 47885,
             "contributors": 646,
             "open_prs": 237,
             "labels": []
@@ -1020,7 +1022,7 @@
             "first_release": "2010-05-17",
             "downloads": 56174156,
             "license": "BSD-3-Clause",
-            "stars": 90316,
+            "stars": 90317,
             "contributors": 3561,
             "open_prs": 570,
             "labels": []
@@ -1157,6 +1159,7 @@
           "metrics": {
             "first_release": "2009-09-09",
             "downloads": 206433769,
+            "license": "MIT",
             "stars": 20786,
             "contributors": 883,
             "open_prs": 617,
@@ -1253,7 +1256,7 @@
             "license": "MIT",
             "stars": 52154,
             "contributors": 1058,
-            "open_prs": 628,
+            "open_prs": 629,
             "labels": []
           }
         },
@@ -1308,7 +1311,7 @@
             "license": "MIT",
             "stars": 3992,
             "contributors": 242,
-            "open_prs": 29,
+            "open_prs": 30,
             "labels": []
           }
         },
@@ -1324,7 +1327,7 @@
             "first_release": "2025-04-30",
             "downloads": 62475637,
             "license": "MIT",
-            "stars": 20734,
+            "stars": 20735,
             "contributors": 58,
             "open_prs": 16,
             "labels": []
@@ -1513,7 +1516,7 @@
             "license": "MIT",
             "stars": 34365,
             "contributors": 706,
-            "open_prs": 214,
+            "open_prs": 215,
             "labels": []
           }
         },
@@ -1620,7 +1623,7 @@
           "metrics": {
             "first_release": "2024-02-15",
             "downloads": 207324706,
-            "license": "Apache-2.0",
+            "license": "MIT OR Apache-2.0",
             "stars": 93678,
             "contributors": 622,
             "open_prs": 787,
@@ -1801,7 +1804,7 @@
           "metrics": {
             "first_release": "2013-10-12",
             "downloads": 3711391,
-            "license": "GPL-2.0",
+            "license": "GPL-2.0-only",
             "stars": 12751,
             "contributors": 587,
             "open_prs": 104,
@@ -1948,6 +1951,7 @@
           "metrics": {
             "first_release": "2013-08-10",
             "downloads": 76713,
+            "license": "LGPL-3.0-only",
             "stars": 34129,
             "contributors": 321,
             "open_prs": 23,
@@ -2065,6 +2069,7 @@
           "metrics": {
             "first_release": "2013-12-16",
             "downloads": 10758715,
+            "license": "BSD-2-Clause",
             "stars": 10718,
             "contributors": 391,
             "open_prs": 88,
@@ -2350,7 +2355,7 @@
             "first_release": "2021-01-15",
             "downloads": 24668245,
             "license": "Unlicense",
-            "stars": 217689,
+            "stars": 217695,
             "contributors": 1772,
             "open_prs": 662,
             "labels": []
@@ -2439,6 +2444,7 @@
           "metrics": {
             "first_release": "2019-03-22",
             "downloads": 418605,
+            "license": "GPL-3.0-or-later",
             "stars": 93,
             "contributors": 6,
             "open_prs": 3,

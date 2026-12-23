@@ -71,8 +71,8 @@ judge for yourself, and don't affect what gets listed.
 | [aider-chat](https://github.com/Aider-AI/aider) | AI pair programming in your terminal | `aider` | 0.86.2<br>2026-02-12 | ★ 50.5k<br>↓ 228k | 182 contributors<br>622 open PRs | Apache-2.0 |
 | [dvc](https://github.com/iterative/dvc) | Command-line tool for version control over data used in machine learning projects | `dvc` | 3.67.1<br>2026-03-31 | ★ 16k<br>↓ 1.8M | 337 contributors<br>61 open PRs | Apache-2.0 |
 | [llm](https://llm.datasette.io/) | Run prompts and conversations with hosted or local language models | `llm` | 0.38<br>2026-11-17 | ★ 12.9k<br>↓ 906.6k | 109 contributors<br>510 open PRs | Apache-2.0 |
-| [mlflow](https://github.com/mlflow/mlflow) | Open source platform for managing the end-to-end machine learning lifecycle | `mlflow` | 3.19.0<br>2026-12-21 | ★ 29.3k<br>↓ 22.8M | 1.3k contributors<br>280 open PRs | Apache-2.0 |
-| [orbi-cli](https://github.com/orbi-build/orbi) | Run a self-hosted coding agent on GitHub issues: label one ai-ready and it writes the code, opens a PR, reviews it in a separate session, merges, and tags a release | `orbi` | 0.7.94<br>2026-12-22 | ★ 273<br>↓ 5.8k | 22 contributors<br>0 open PRs | AGPL-3.0 |
+| [mlflow](https://github.com/mlflow/mlflow) | Open source platform for managing the end-to-end machine learning lifecycle | `mlflow` | 3.19.0<br>2026-12-21 | ★ 29.3k<br>↓ 22.8M | 1.3k contributors<br>281 open PRs | Apache-2.0 |
+| [orbi-cli](https://github.com/orbi-build/orbi) | Run a self-hosted coding agent on GitHub issues: label one ai-ready and it writes the code, opens a PR, reviews it in a separate session, merges, and tags a release | `orbi` | 0.7.94<br>2026-12-22 | ★ 273<br>↓ 5.8k | 22 contributors<br>0 open PRs | AGPL-3.0-only OR LicenseRef-Sustainable-Use-1.0 |
 | [rote-cli](https://github.com/trevhud/rote) | Compile an AI agent skill into a typed, deterministic pipeline with per-step tests | `rote` | 0.19.4<br>2026-10-30 | ★ 9<br>↓ 277 | 2 contributors<br>2 open PRs | Apache-2.0 |
 
 
@@ -141,8 +141,8 @@ uvx --from rote-cli rote compile ./my-skill --runtime python --out ./build
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [csvkit](https://csvkit.readthedocs.io/) | Suite of command-line tools for CSV files | `csvclean`, `csvcut`, `csvformat`, `csvgrep`, `csvjoin`, `csvjson`, `csvlook`, `csvpy`, `csvsort`, `csvsql`, `csvstack`, `csvstat`, `in2csv`, `sql2csv` | 2.2.0<br>2025-12-15 | ★ 6.4k<br>↓ 512.7k | 125 contributors<br>50 open PRs | MIT<br>**Quiet** |
-| [genokeeper](https://github.com/genokeeper/genokeeper) | Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device | `genokeeper` | 0.3.1<br>2026-12-17 | ★ 3<br>↓ 268 | 3 contributors<br>3 open PRs | AGPL-3.0<br>**New** |
+| [csvkit](https://csvkit.readthedocs.io/) | Suite of command-line tools for CSV files | `csvclean`, `csvcut`, `csvformat`, `csvgrep`, `csvjoin`, `csvjson`, `csvlook`, `csvpy`, `csvsort`, `csvsql`, `csvstack`, `csvstat`, `in2csv`, `sql2csv` | 2.2.0<br>2025-12-15 | ★ 6.4k<br>↓ 512.7k | 125 contributors<br>51 open PRs | MIT<br>**Quiet** |
+| [genokeeper](https://github.com/genokeeper/genokeeper) | Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device | `genokeeper` | 0.3.1<br>2026-12-17 | ★ 3<br>↓ 268 | 3 contributors<br>3 open PRs | AGPL-3.0-or-later<br>**New** |
 | [jc](https://github.com/kellyjonbrazil/jc) | Convert command output and file formats to structured JSON | `jc` | 1.26.3<br>2026-11-29 | ★ 8.7k<br>↓ 620.9k | 99 contributors<br>15 open PRs | MIT |
 | [jello](https://github.com/kellyjonbrazil/jello) | Filter JSON and JSON Lines using Python expressions | `jello` | 2.1.0<br>2026-12-06 | ★ 536<br>↓ 5.4k | 6 contributors<br>0 open PRs | MIT |
 | [visidata](https://github.com/saulpw/visidata) | Interactive multitool for exploring, analyzing, and converting datasets in the terminal | `vd`, `visidata` | 3.5.1<br>2026-12-14 | ★ 9.5k<br>↓ 34.3k | 131 contributors<br>3 open PRs | GPL-3.0 |
@@ -292,7 +292,7 @@ uvx --from sqlparse sqlformat --reindent --keywords upper query.sql
 | [copier](https://copier.readthedocs.io/) | Library for rendering project templates | `copier` | 9.19.2<br>2026-12-22 | ★ 3.7k<br>↓ 2.8M | 138 contributors<br>52 open PRs | MIT |
 | [ipython](https://ipython.org/) | Enhanced interactive Python shell | `ipython`, `ipython3` | 9.19.1<br>2026-11-23 | ★ 16.8k<br>↓ 125.2M | 1.1k contributors<br>49 open PRs | BSD-3-Clause |
 | [jupyter-core](https://jupyter.org/) | Core functionality for Jupyter projects | `jupyter`, `jupyter-migrate`, `jupyter-troubleshoot` | 5.9.1<br>2025-10-16 | ★ 219<br>↓ 116.8M | 72 contributors<br>19 open PRs | BSD-3-Clause<br>**Quiet** |
-| [pudb](https://github.com/inducer/pudb) | Full-screen, console-based visual debugger for Python | `pudb` | 2026.1<br>2026-10-13 | ★ 3.2k<br>↓ 650.4k | 107 contributors<br>22 open PRs | — |
+| [pudb](https://github.com/inducer/pudb) | Full-screen, console-based visual debugger for Python | `pudb` | 2026.1<br>2026-10-13 | ★ 3.2k<br>↓ 650.4k | 107 contributors<br>22 open PRs | MIT |
 | [typer](https://typer.tiangolo.com/) | Build CLI applications | `typer` | 0.29.5<br>2026-12-18 | ★ 20.6k<br>↓ 335.4M | 107 contributors<br>49 open PRs | MIT |
 
 
@@ -318,7 +318,7 @@ uvx --from jupyter-core jupyter --paths
 | [markdown](https://python-markdown.github.io/) | Python implementation of Markdown | `markdown_py` | 3.11.4<br>2026-11-25 | ★ 4.2k<br>↓ 127.1M | 210 contributors<br>18 open PRs | BSD-3-Clause |
 | [packready](https://github.com/Foxy9795/packready) | Check documentation folders for missing linked files and images before going offline | `packready` | 0.4.0<br>2026-12-19 | ★ 0<br>↓ 312 | 21 contributors<br>3 open PRs | MIT<br>**New** |
 | [pdoc](https://pdoc.dev/) | Auto-generate API documentation for Python projects | `pdoc` | 16.0.0<br>2025-10-27 | ★ 2.5k<br>↓ 1M | 68 contributors<br>34 open PRs | MIT-0<br>**Quiet** |
-| [sphinx](https://www.sphinx-doc.org/) | Build project and API documentation in multiple output formats | `sphinx-apidoc`, `sphinx-autogen`, `sphinx-build`, `sphinx-quickstart` | 9.2.0<br>2026-10-21 | ★ 8.1k<br>↓ 20.4M | 921 contributors<br>365 open PRs | — |
+| [sphinx](https://www.sphinx-doc.org/) | Build project and API documentation in multiple output formats | `sphinx-apidoc`, `sphinx-autogen`, `sphinx-build`, `sphinx-quickstart` | 9.2.0<br>2026-10-21 | ★ 8.1k<br>↓ 20.4M | 921 contributors<br>365 open PRs | BSD-2-Clause |
 
 
 <details>
@@ -363,10 +363,10 @@ uvx --from sphinx sphinx-build -b html docs docs/_build/html
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
 | [easyocr](https://www.jaided.ai/easyocr/) | Ready-to-use OCR with 80+ languages supported | `easyocr` | 1.7.2<br>2024-09-24 | ★ 30.2k<br>↓ 2M | 131 contributors<br>77 open PRs | Apache-2.0<br>**Quiet** |
-| [html2text](https://github.com/Alir3z4/html2text/) | Convert HTML to Markdown-formatted text | `html2text` | 2025.4.15<br>2025-04-15 | ★ 2.1k<br>↓ 15.7M | 82 contributors<br>58 open PRs | GPL-3.0<br>**Quiet** |
+| [html2text](https://github.com/Alir3z4/html2text/) | Convert HTML to Markdown-formatted text | `html2text` | 2025.4.15<br>2025-04-15 | ★ 2.1k<br>↓ 15.7M | 82 contributors<br>58 open PRs | GPL-3.0-or-later<br>**Quiet** |
 | [img2pdf](https://pypi.org/project/img2pdf/) | Convert raster images to PDF without unnecessary re-encoding | `img2pdf` | 0.6.3<br>2025-11-05 | ↓ 3.6M | — | **Quiet** |
 | [markitdown](https://github.com/microsoft/markitdown) | Convert documents and other file formats to Markdown | `markitdown` | 0.1.10<br>2026-12-03 | ★ 203.8k<br>↓ 37.2M | 136 contributors<br>611 open PRs | MIT |
-| [ocrmypdf](https://ocrmypdf.readthedocs.io/) | Add a searchable OCR text layer to scanned PDF files | `ocrmypdf` | 17.15.1<br>2026-12-06 | ★ 35.5k<br>↓ 1.2M | 147 contributors<br>15 open PRs | MPL-2.0 |
+| [ocrmypdf](https://ocrmypdf.readthedocs.io/) | Add a searchable OCR text layer to scanned PDF files | `ocrmypdf` | 17.15.1<br>2026-12-06 | ★ 35.6k<br>↓ 1.2M | 147 contributors<br>15 open PRs | MPL-2.0 |
 | [textract](https://textract.readthedocs.io/) | Extract text from various document formats | `textract` | 2.1.0<br>2026-09-01 | ★ 4.7k<br>↓ 384.1k | 50 contributors<br>8 open PRs | MIT |
 
 
@@ -481,15 +481,15 @@ uvx --from django django-admin startproject myproject
 | [check-jsonschema](https://check-jsonschema.readthedocs.io/) | Validate JSON and YAML files against JSON Schema | `check-jsonschema` | 0.40.0<br>2026-11-28 | ★ 363<br>↓ 4M | 37 contributors<br>7 open PRs | — |
 | [coverage](https://coverage.readthedocs.io/) | Code coverage measurement | `coverage`, `coverage3` | 7.18.0<br>2026-11-29 | ★ 3.4k<br>↓ 379.2M | 253 contributors<br>73 open PRs | Apache-2.0 |
 | [deptry](https://deptry.com/) | Check Python projects for dependency declaration issues | `deptry` | 0.25.1<br>2026-03-18 | ★ 1.5k<br>↓ 15.4M | 16 contributors<br>35 open PRs | MIT |
-| [mypy](https://mypy.readthedocs.io/) | Optional static typing for Python | `mypy` | 2.5.0<br>2026-12-16 | ★ 20.7k<br>↓ 206.4M | 883 contributors<br>617 open PRs | — |
+| [mypy](https://mypy.readthedocs.io/) | Optional static typing for Python | `mypy` | 2.5.0<br>2026-12-16 | ★ 20.7k<br>↓ 206.4M | 883 contributors<br>617 open PRs | MIT |
 | [nox](https://nox.thea.codes/) | Flexible test automation | `nox`, `tox-to-nox` | 2026.10.20<br>2026-10-20 | ★ 1.5k<br>↓ 4.2M | 164 contributors<br>40 open PRs | Apache-2.0 |
 | [pre-commit](https://github.com/pre-commit/pre-commit) | Framework for managing and maintaining multi-language git hooks | `pre-commit` | 4.7.0<br>2026-10-12 | ★ 15.7k<br>↓ 159.2M | 168 contributors<br>9 open PRs | MIT |
 | [pyright](https://github.com/microsoft/pyright) | Static type checker for Python | `pyright`, `pyright-langserver`, `pyright-python`, `pyright-python-langserver` | 1.1.414<br>2026-09-10 | ★ 15.7k<br>↓ 61M | 169 contributors<br>160 open PRs | — |
 | [pytest](https://docs.pytest.org/) | Testing framework | `pytest`, `py.test` | 9.2.0<br>2026-10-27 | ★ 15k<br>↓ 1B | 1.2k contributors<br>295 open PRs | MIT |
-| [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter | `ruff` | 0.17.8<br>2026-12-17 | ★ 52.1k<br>↓ 488.3M | 1k contributors<br>628 open PRs | MIT |
+| [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter | `ruff` | 0.17.8<br>2026-12-17 | ★ 52.1k<br>↓ 488.3M | 1k contributors<br>629 open PRs | MIT |
 | [schemathesis](https://schemathesis.readthedocs.io/) | Property-based testing for APIs | `schemathesis`, `st` | 4.36.5<br>2026-12-22 | ★ 3.9k<br>↓ 7.2M | 94 contributors<br>6 open PRs | MIT |
 | [tavern](https://github.com/taverntesting/tavern) | pytest plugin, command-line tool, and Python library for automated testing of APIs | `tavern-ci` | 4.0.2<br>2026-12-20 | ★ 1.1k<br>↓ 257.4k | 73 contributors<br>5 open PRs | MIT |
-| [tox](https://tox.wiki/) | Automate and standardize testing | `tox` | 4.71.1<br>2026-12-19 | ★ 3.9k<br>↓ 15.2M | 242 contributors<br>29 open PRs | MIT |
+| [tox](https://tox.wiki/) | Automate and standardize testing | `tox` | 4.71.1<br>2026-12-19 | ★ 3.9k<br>↓ 15.2M | 242 contributors<br>30 open PRs | MIT |
 | [ty](https://github.com/astral-sh/ty) | An extremely fast Python type checker and language server | `ty` | 1.5.0<br>2026-12-17 | ★ 20.7k<br>↓ 62.4M | 58 contributors<br>16 open PRs | MIT |
 | [vulture](https://github.com/jendrikseipp/vulture) | Find unused code in Python projects | `vulture` | 2.16<br>2026-03-25 | ★ 5k<br>↓ 19.6M | 54 contributors<br>51 open PRs | MIT |
 
@@ -567,12 +567,12 @@ uvx --from scalene scalene script.py
 | [bump-my-version](https://callowayproject.github.io/bump-my-version/) | Update version numbers across project files | `bump-my-version` | 1.8.8<br>2026-12-12 | ★ 640<br>↓ 949.4k | 48 contributors<br>4 open PRs | MIT |
 | [commitizen](https://commitizen-tools.github.io/commitizen/) | Standardize commit messages, version bumps, and changelogs | `cz`, `git-cz` | 4.21.0<br>2026-12-22 | ★ 3.5k<br>↓ 3.9M | 192 contributors<br>68 open PRs | MIT |
 | [pipx](https://pypa.github.io/pipx/) | Install and run Python applications in isolated environments | `pipx` | 1.22.0<br>2026-12-19 | ★ 13k<br>↓ 3.4M | 293 contributors<br>13 open PRs | MIT |
-| [poetry](https://python-poetry.org/) | Python packaging and dependency management | `poetry` | 2.5.3<br>2026-12-08 | ★ 34.3k<br>↓ 44.6M | 706 contributors<br>214 open PRs | MIT |
+| [poetry](https://python-poetry.org/) | Python packaging and dependency management | `poetry` | 2.5.3<br>2026-12-08 | ★ 34.3k<br>↓ 44.6M | 706 contributors<br>215 open PRs | MIT |
 | [py2app](https://py2app.readthedocs.io/) | Create standalone Mac OS X applications | `py2applet` | 0.28.10<br>2026-02-13 | ★ 426<br>↓ 28.1k | 31 contributors<br>17 open PRs | — |
 | [pyarmor](https://pyarmor.dashingsoft.com/) | Tool for obfuscating Python scripts | `pyarmor`, `pyarmor-7`, `pyarmor-8`, `pyarmor-auth` | 9.3.2<br>2026-12-18 | ★ 5.2k<br>↓ 373.8k | 40 contributors<br>0 open PRs | — |
 | [pyinstaller](https://www.pyinstaller.org/) | Convert Python programs into stand-alone executables | `pyi-archive_viewer`, `pyi-bindepend`, `pyi-grab_version`, `pyi-makespec`, `pyi-set_version`, `pyinstaller` | 6.22.3<br>2026-09-12 | ★ 13.1k<br>↓ 11.3M | 507 contributors<br>21 open PRs | — |
 | [shiv](https://github.com/linkedin/shiv) | Build fully self-contained Python zipapps | `shiv`, `shiv-info` | 1.0.8<br>2024-11-01 | ★ 1.9k<br>↓ 409.3k | 45 contributors<br>19 open PRs | BSD-2-Clause<br>**Quiet** |
-| [uv](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | `uv` | 0.14.0<br>2026-12-17 | ★ 93.6k<br>↓ 207.3M | 622 contributors<br>787 open PRs | Apache-2.0 |
+| [uv](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | `uv` | 0.14.0<br>2026-12-17 | ★ 93.6k<br>↓ 207.3M | 622 contributors<br>787 open PRs | MIT OR Apache-2.0 |
 | [uv-upsync](https://github.com/pivoshenko/uv-upsync) | uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml | `uv-upsync` | 2.5.1<br>2026-12-13 | ★ 8<br>↓ 875 | 2 contributors<br>0 open PRs | MIT |
 | [wheelgap](https://github.com/wheelgap/wheelgap) | Find dependencies in a lockfile that have no prebuilt wheel for your target platform (ARM, Alpine, Windows ARM, free-threaded Python) | `wheelgap` | 0.19.0<br>2026-12-06 | ★ 14<br>↓ 2.3k | 91 contributors<br>7 open PRs | MIT<br>**New** |
 
@@ -643,7 +643,7 @@ uvx wheelgap numpy psycopg2 -p 3.13 -t linux-aarch64,musl-x86_64
 | [fsociety](https://github.com/fsociety-team/fsociety) | Modular penetration testing framework | `fsociety` | 3.2.9<br>2023-06-16 | ★ 1.9k<br>↓ 873 | 12 contributors<br>14 open PRs | MIT<br>**Quiet** |
 | [iotaudit](https://github.com/emirmrkaljevic/iotaudit) | Audit your own smart home devices: who they talk to, unencrypted traffic, open ports, default passwords, known CVEs and UPnP port forwards, with an A to F grade and an HTML report | `iotaudit` | 0.1.51<br>2026-12-23 | ★ 19<br>↓ 3.7k | 2 contributors<br>0 open PRs | MIT<br>**New** |
 | [pip-audit](https://github.com/pypa/pip-audit) | Audit Python dependencies for known vulnerabilities | `pip-audit` | 2.10.1<br>2026-06-10 | ★ 1.4k<br>↓ 45.7M | 45 contributors<br>10 open PRs | Apache-2.0 |
-| [scapy](https://scapy.net/) | Packet manipulation program | `scapy` | 2.8.0<br>2026-10-02 | ★ 12.7k<br>↓ 3.7M | 587 contributors<br>104 open PRs | GPL-2.0 |
+| [scapy](https://scapy.net/) | Packet manipulation program | `scapy` | 2.8.0<br>2026-10-02 | ★ 12.7k<br>↓ 3.7M | 587 contributors<br>104 open PRs | GPL-2.0-only |
 | [sqlmap](https://sqlmap.org/) | Automatic SQL injection and database takeover tool | `sqlmap` | 1.10.12<br>2026-12-03 | ★ 39.3k<br>↓ 76.6k | 168 contributors<br>0 open PRs | — |
 | [uncompyle6](https://github.com/rocky/python-uncompyle6) | Native Python cross-version decompiler that translates Python bytecode back into equivalent Python source code | `uncompyle6` | 3.9.3<br>2025-09-29 | ★ 4.3k<br>↓ 218.5k | 40 contributors<br>6 open PRs | GPL-3.0<br>**Quiet** |
 | [zizmor](https://docs.zizmor.sh/) | Find security problems in GitHub Actions workflows | `zizmor` | 1.33.1<br>2026-11-22 | ★ 7.3k<br>↓ 14.6M | 120 contributors<br>34 open PRs | MIT |
@@ -703,7 +703,7 @@ uvx --from zizmor zizmor --offline .
 | [ansible](https://www.ansible.com/) | Automation tool for IT infrastructure | `ansible-community` | 15.1.0<br>2026-12-01 | ★ 71.9k<br>↓ 9.2M | 6.9k contributors<br>395 open PRs | GPL-3.0 |
 | [awscli](https://aws.amazon.com/cli/) | Official command-line interface for Amazon Web Services | `aws` | 1.46.3<br>2026-11-05 | ★ 17.4k<br>↓ 85.2M | 547 contributors<br>353 open PRs | — |
 | [bpytop](https://github.com/aristocratos/bpytop) | Resource monitor that shows usage and stats for processor, memory, disks, network, and processes | `bpytop` | 1.0.68<br>2021-12-22 | ★ 10.9k<br>↓ 2.8k | 36 contributors<br>9 open PRs | Apache-2.0<br>**Quiet** |
-| [glances](https://github.com/nicolargo/glances) | Cross-platform monitoring tool with curses or Web based interface | `glances` | 5.0.0<br>2026-12-05 | ★ 34.1k<br>↓ 76.7k | 321 contributors<br>23 open PRs | — |
+| [glances](https://github.com/nicolargo/glances) | Cross-platform monitoring tool with curses or Web based interface | `glances` | 5.0.0<br>2026-12-05 | ★ 34.1k<br>↓ 76.7k | 321 contributors<br>23 open PRs | LGPL-3.0-only |
 | [platformio](https://github.com/platformio/platformio-core) | Open source ecosystem for IoT development with cross-platform IDE and unified debugger | `platformio`, `pio` | 6.2.0<br>2026-09-05 | ★ 9.7k<br>↓ 1.7M | 112 contributors<br>40 open PRs | Apache-2.0 |
 
 
@@ -730,7 +730,7 @@ uvx --from ansible ansible-community --version
 | [invoke](https://github.com/pyinvoke/invoke) | Tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks | `invoke`, `inv` | 3.0.3<br>2026-04-07 | ★ 4.7k<br>↓ 78.5M | 63 contributors<br>131 open PRs | BSD-2-Clause |
 | [plan](https://github.com/fengsp/plan) | Crontab file manager | `plan-quickstart` | 0.5<br>2015-02-16 | ★ 1.1k<br>↓ 2.4k | 7 contributors<br>3 open PRs | **Quiet** |
 | [prefect](https://www.prefect.io/) | Workflow management system | `prefect` | 3.9.9<br>2026-12-22 | ★ 24.3k<br>↓ 10.6M | 569 contributors<br>94 open PRs | Apache-2.0 |
-| [rq](https://python-rq.org/) | Simple job queues for Python | `rq`, `rqinfo`, `rqworker` | 3.1.0<br>2026-12-10 | ★ 10.7k<br>↓ 10.7M | 391 contributors<br>88 open PRs | — |
+| [rq](https://python-rq.org/) | Simple job queues for Python | `rq`, `rqinfo`, `rqworker` | 3.1.0<br>2026-12-10 | ★ 10.7k<br>↓ 10.7M | 391 contributors<br>88 open PRs | BSD-2-Clause |
 | [trapyze](https://kapistyn.github.io/trapyze/) | Desktop launcher and scheduler for Python scripts, with a settings window per script, plans, a key vault and run history | `trapyze` | 0.23.1<br>2026-11-26 | ★ 0<br>↓ 1.2k | 2 contributors<br>0 open PRs | MIT<br>**New** |
 
 
@@ -874,7 +874,7 @@ uvx yt-dlp -x --audio-format mp3 https://www.youtube.com/watch?v=dQw4w9WgXcQ
 | [faker](https://faker.readthedocs.io/) | Generator for fake data | `faker` | 40.83.0<br>2026-12-17 | ★ 19.5k<br>↓ 79.2M | 724 contributors<br>70 open PRs | MIT |
 | [howdoi](https://github.com/gleitz/howdoi) | Instant coding answers via the command line | `howdoi` | 2.0.20<br>2022-10-03 | ★ 10.8k<br>↓ 826 | 87 contributors<br>2 open PRs | MIT<br>**Quiet** |
 | [magic-wormhole](https://github.com/magic-wormhole/magic-wormhole) | Tool to get things from one computer to another, safely | `wormhole` | 0.25.0<br>2026-11-26 | ★ 23.1k<br>↓ 780.9k | 103 contributors<br>24 open PRs | MIT |
-| [pyclean](https://github.com/bittner/pyclean) | Pure Python cross-platform pycache cleaner | `pyclean` | 3.7.0<br>2026-05-23 | ★ 93<br>↓ 418.6k | 6 contributors<br>3 open PRs | — |
+| [pyclean](https://github.com/bittner/pyclean) | Pure Python cross-platform pycache cleaner | `pyclean` | 3.7.0<br>2026-05-23 | ★ 93<br>↓ 418.6k | 6 contributors<br>3 open PRs | GPL-3.0-or-later |
 | [qrcode](https://github.com/lincolnloop/python-qrcode) | Pure Python QR Code generator | `qr` | 8.3.1<br>2026-12-16 | ★ 4.9k<br>↓ 39.8M | 87 contributors<br>6 open PRs | — |
 | [shortuuid](https://github.com/skorokithakis/shortuuid) | Generator for concise, unambiguous, URL-safe UUIDs | `shortuuid` | 1.0.13<br>2024-03-11 | ★ 2.1k<br>↓ 29.1M | 44 contributors<br>0 open PRs | BSD-3-Clause<br>**Quiet** |
 | [speedtest-cli](https://github.com/sivel/speedtest-cli) | Command line interface for testing internet bandwidth using speedtest.net | `speedtest-cli` | 2.1.3<br>2021-04-08 | ★ 14k<br>↓ 261.3k | 10 contributors<br>0 open PRs | Apache-2.0<br>**Quiet**<br>**Archived** |
