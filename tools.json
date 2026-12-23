@@ -22,7 +22,7 @@
             "first_release": "2023-06-08",
             "downloads": 228043,
             "license": "Apache-2.0",
-            "stars": 50571,
+            "stars": 50572,
             "contributors": 182,
             "open_prs": 622,
             "labels": []
@@ -83,7 +83,7 @@
             "license": "Apache-2.0",
             "stars": 29375,
             "contributors": 1321,
-            "open_prs": 282,
+            "open_prs": 280,
             "labels": []
           }
         },
@@ -103,8 +103,8 @@
               "description": "Show the in-progress issue, the next ready issue and the latest result per repo"
             }
           ],
-          "version": "0.7.93",
-          "last_release": "2026-12-18",
+          "version": "0.7.94",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2026-09-15",
             "downloads": 5835,
@@ -287,7 +287,7 @@
             "first_release": "2017-01-04",
             "downloads": 34355,
             "license": "GPL-3.0",
-            "stars": 9544,
+            "stars": 9545,
             "contributors": 131,
             "open_prs": 3,
             "labels": []
@@ -316,7 +316,7 @@
             "first_release": "2017-11-13",
             "downloads": 238407,
             "license": "Apache-2.0",
-            "stars": 11849,
+            "stars": 11850,
             "contributors": 130,
             "open_prs": 194,
             "labels": []
@@ -426,8 +426,8 @@
               "description": "Introspect a SQLite database and generate model code"
             }
           ],
-          "version": "4.5.3",
-          "last_release": "2026-10-07",
+          "version": "4.5.4",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2010-10-18",
             "downloads": 42339217,
@@ -475,7 +475,7 @@
             "license": "MIT",
             "stars": 10072,
             "contributors": 822,
-            "open_prs": 53,
+            "open_prs": 52,
             "labels": []
           }
         },
@@ -569,8 +569,8 @@
           "execs": [
             "copier"
           ],
-          "version": "9.19.1",
-          "last_release": "2026-10-13",
+          "version": "9.19.2",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2019-02-07",
             "downloads": 2881515,
@@ -849,7 +849,7 @@
             "first_release": "2024-11-13",
             "downloads": 37217155,
             "license": "MIT",
-            "stars": 203842,
+            "stars": 203846,
             "contributors": 136,
             "open_prs": 611,
             "labels": []
@@ -948,7 +948,7 @@
             "first_release": "2012-04-09",
             "downloads": 3988179,
             "license": "MIT",
-            "stars": 47881,
+            "stars": 47882,
             "contributors": 646,
             "open_prs": 237,
             "labels": []
@@ -1264,8 +1264,8 @@
             "schemathesis",
             "st"
           ],
-          "version": "4.36.4",
-          "last_release": "2026-12-19",
+          "version": "4.36.5",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2019-08-26",
             "downloads": 7278075,
@@ -1469,8 +1469,8 @@
               "cmd": "uvx --from commitizen cz --help"
             }
           ],
-          "version": "4.20.6",
-          "last_release": "2026-12-21",
+          "version": "4.21.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2017-11-08",
             "downloads": 3955038,
@@ -1621,7 +1621,7 @@
             "first_release": "2024-02-15",
             "downloads": 207324706,
             "license": "Apache-2.0",
-            "stars": 93677,
+            "stars": 93678,
             "contributors": 622,
             "open_prs": 787,
             "labels": []
@@ -1753,8 +1753,8 @@
               "description": "Grade every device seen in an existing packet capture, no root needed"
             }
           ],
-          "version": "0.1.50",
-          "last_release": "2026-12-21",
+          "version": "0.1.51",
+          "last_release": "2026-12-23",
           "metrics": {
             "first_release": "2026-10-23",
             "downloads": 3799,
@@ -2040,8 +2040,8 @@
           "execs": [
             "prefect"
           ],
-          "version": "3.9.8",
-          "last_release": "2026-12-10",
+          "version": "3.9.9",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2019-03-24",
             "downloads": 10606735,
@@ -2350,7 +2350,7 @@
             "first_release": "2021-01-15",
             "downloads": 24668245,
             "license": "Unlicense",
-            "stars": 217684,
+            "stars": 217689,
             "contributors": 1772,
             "open_prs": 662,
             "labels": []
@@ -2546,8 +2546,8 @@
               "description": "Open GitHub profile directly"
             }
           ],
-          "version": "1.2.17",
-          "last_release": "2026-10-04",
+          "version": "1.2.19",
+          "last_release": "2026-12-23",
           "metrics": {
             "first_release": "2025-03-25",
             "downloads": 147,
