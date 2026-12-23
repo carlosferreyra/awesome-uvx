@@ -12,6 +12,10 @@ Executable command(s):
 
 Please write one or two sentences about what this CLI helps people do.
 
+## Are you the author or a maintainer of this tool?
+
+Yes or no. Either is fine.
+
 ## Checklist
 
 - [ ] If I changed catalog data or the README template, I ran `uv run scripts/readme.py` and included the generated `README.md`.
