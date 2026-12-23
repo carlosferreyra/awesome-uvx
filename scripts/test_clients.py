@@ -68,27 +68,31 @@ def test_tool(package: str, exec_name: str) -> tuple[bool, str, str]:
     failure_type is one of: network, not_found, wrong_binary, execution_error
     On success, failure_type is empty string.
     """
+    # Match the catalog example for Aider's pinned SciPy dependency.
+    python = " --python 3.12" if package == "aider-chat" else ""
+    install = f"uv tool install --force{python} {package}"
+    fallback = f"uvx{python} --from {package} {exec_name} --help"
     # Method 1: uv tool install
-    ok, out, err = run(f"uv tool install --force {package}")
-    details = f"uv tool install --force {package}\n{out}\n{err}\n"
+    ok, out, err = run(install)
+    details = f"{install}\n{out}\n{err}\n"
     if ok:
         return True, "", ""
 
     # Retry once on network errors before giving up
     if NETWORK_PATTERNS.search(out + err):
-        ok, out, err = run(f"uv tool install --force {package}")
+        ok, out, err = run(install)
         details += f"Retry install\n{out}\n{err}\n"
         if ok:
             return True, "", ""
         return False, "network", details
 
     # Method 2: uvx --from
-    ok2, out2, err2 = run(f"uvx --from {package} {exec_name} --help")
+    ok2, out2, err2 = run(fallback)
     if ok2:
         return True, "", ""
 
     # Classify based on combined output of both attempts
-    details += f"uvx --from {package} {exec_name} --help\n{out2}\n{err2}\n"
+    details += f"{fallback}\n{out2}\n{err2}\n"
     return False, classify_failure(out + out2, err + err2), details
 
 
