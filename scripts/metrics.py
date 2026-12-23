@@ -75,6 +75,8 @@ def pypi(client: httpx.Client, package: str, tool: dict) -> tuple[dict, str | No
     data = response.json()
     uploads = [f["upload_time"][:10] for files in data["releases"].values() for f in files]
     found = {"first_release": min(uploads)} if uploads else {}
+    if data["info"].get("license_expression"):
+        found["license"] = data["info"]["license_expression"]
     return found, find_repo(url, data["info"].get("project_urls") or {})
 
 
@@ -162,7 +164,7 @@ def main() -> int:
         found, repo = registry[name]
         old = tool.get("metrics", {})
         source = hosted.get(repo, {}) | people.get(repo, {})
-        fresh = old | found | downloads.get(name, {}) | source
+        fresh = old | source | found | downloads.get(name, {})
         metrics = {field: fresh[field] for field in FIELDS if field in fresh}
         if (used.count(source["repo"]) > 1) if source else old.get("shared_repo"):
             metrics["shared_repo"] = True
