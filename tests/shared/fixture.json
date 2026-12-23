@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "name": "Example",
+      "slug": "example",
+      "tools": {
+        "complete": {
+          "description": "Has every indicator",
+          "url": "https://example.com/complete",
+          "execs": ["complete"],
+          "version": "1.2.0",
+          "last_release": "2026-12-01",
+          "metrics": {
+            "first_release": "2026-11-01",
+            "downloads": 1925932840,
+            "license": "MIT",
+            "stars": 71305,
+            "contributors": 543,
+            "open_prs": 28,
+            "labels": ["New"]
+          }
+        },
+        "empty": {
+          "description": "Has no indicators yet",
+          "url": "https://example.com/empty",
+          "execs": ["empty"],
+          "version": "0.1.0",
+          "last_release": "2026-12-02"
+        },
+        "partial": {
+          "description": "Isn't on GitHub",
+          "url": "https://example.com/partial",
+          "execs": ["partial"],
+          "version": "2.0.0",
+          "last_release": "2025-01-01",
+          "metrics": {
+            "first_release": "2019-05-01",
+            "downloads": 999,
+            "labels": ["Quiet"]
+          }
+        },
+        "shared": {
+          "description": "Shares a repository, with zeros and round numbers",
+          "url": "https://example.com/shared",
+          "execs": ["shared", "sh2"],
+          "version": "3.0.0",
+          "last_release": "2025-02-01",
+          "metrics": {
+            "first_release": "2020-01-01",
+            "downloads": 1000000,
+            "license": "Apache-2.0",
+            "stars": 0,
+            "contributors": 1,
+            "open_prs": 0,
+            "shared_repo": true,
+            "labels": ["Quiet", "Archived"]
+          }
+        }
+      }
+    }
+  ]
+}

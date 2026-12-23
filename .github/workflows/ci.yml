@@ -55,7 +55,7 @@ jobs:
       - name: Test maintenance scripts
         id: tests
         run: |
-          { uv run --with httpx python -m unittest discover -s tests -v; } 2>&1 | tee tests.log
+          { uv run --with httpx --with jinja2 --with jsonschema python -m unittest discover -s tests -v; } 2>&1 | tee tests.log
 
       - name: Check README freshness
         id: readme

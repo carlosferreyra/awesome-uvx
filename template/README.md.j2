@@ -33,14 +33,26 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 - [{{ category.name }}](#{{ category.slug }}) ({{ category.tools | length }})
 {%- endfor %}
 
+## Reading the table
+
+Any tool can be listed, whatever its age or popularity. These numbers are updated weekly to help you
+judge for yourself, and don't affect what gets listed.
+
+- **Popularity:** ★ GitHub stars and ↓ PyPI downloads last month. Automated installs inflate downloads.
+- **Activity:** contributors and open pull requests on GitHub.
+- **New:** first released less than 90 days ago. **Quiet:** no release for a year, often because the
+  tool is finished. **Archived:** the source repository is read-only.
+- **\*** The repository is shared by several listed tools, so its numbers cover all of them.
+- **—** Not available.
+
 {% for category in categories %}
 <a id="{{ category.slug }}"></a>
 
 ## {{ category.name }}
 
-| Name | Description | Executable(s) | Latest Release |
-|:-----|:------------|:--------------|:--------------|
-{% for pkg_name, pkg in category.tools.items() %}| [{{ pkg_name }}]({{ pkg.url }}) | {{ pkg.description | escape_pipe }} | {% for exec in pkg.execs %}`{{ exec }}`{% if not loop.last %}, {% endif %}{% endfor %} | {% if pkg.version %}{{ pkg.version }}{% if pkg.last_release %}<br>{{ pkg.last_release }}{% endif %}{% else %}—{% endif %} |
+| Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
+|:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
+{% for pkg_name, pkg in category.tools.items() %}| [{{ pkg_name }}]({{ pkg.url }}) | {{ pkg.description | escape_pipe }} | {% for exec in pkg.execs %}`{{ exec }}`{% if not loop.last %}, {% endif %}{% endfor %} | {% if pkg.version %}{{ pkg.version }}{% if pkg.last_release %}<br>{{ pkg.last_release }}{% endif %}{% else %}—{% endif %} | {{ pkg | popularity }} | {{ pkg | activity }} | {{ pkg | labels }} |
 {% endfor %}
 {% for pkg_name, pkg in category.tools.items() %}{% if pkg.examples %}
 <details>

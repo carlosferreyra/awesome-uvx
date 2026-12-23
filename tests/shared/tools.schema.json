@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Awesome list catalog",
+  "type": "object",
+  "required": ["categories"],
+  "additionalProperties": false,
+  "properties": {
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "slug", "tools"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "slug": { "type": "string", "minLength": 1 },
+          "tools": { "type": "object", "minProperties": 1, "additionalProperties": { "$ref": "#/$defs/tool" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "count": { "type": "integer", "minimum": 0 },
+    "tool": {
+      "type": "object",
+      "required": ["description", "url", "execs"],
+      "additionalProperties": false,
+      "properties": {
+        "description": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "execs": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["cmd"],
+            "additionalProperties": false,
+            "properties": { "cmd": { "type": "string", "minLength": 1 }, "description": { "type": "string" } }
+          }
+        },
+        "repo": {
+          "description": "GitHub owner/name, only when the registry points to the wrong repository or none.",
+          "type": "string",
+          "pattern": "^[\\w.-]+/[\\w.-]+$"
+        },
+        "npm": { "type": "boolean" },
+        "pypi": { "type": "boolean" },
+        "crates_io": { "type": "boolean" },
+        "version": { "type": "string" },
+        "last_release": { "$ref": "#/$defs/date" },
+        "metrics": {
+          "description": "Written by the weekly sync. Unknown values are left out, never set to zero.",
+          "type": "object",
+          "required": ["labels"],
+          "additionalProperties": false,
+          "properties": {
+            "first_release": { "$ref": "#/$defs/date" },
+            "downloads": { "$ref": "#/$defs/count" },
+            "license": { "type": "string", "minLength": 1 },
+            "stars": { "$ref": "#/$defs/count" },
+            "contributors": { "$ref": "#/$defs/count" },
+            "open_prs": { "$ref": "#/$defs/count" },
+            "shared_repo": { "const": true },
+            "labels": { "type": "array", "uniqueItems": true, "items": { "enum": ["New", "Quiet", "Archived"] } }
+          }
+        }
+      }
+    }
+  }
+}
