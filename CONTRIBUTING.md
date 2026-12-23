@@ -92,6 +92,10 @@ below).
 | `url`        | yes      | Link to official docs or repo (`http://` or `https://` only)  |
 | `execs`      | yes      | Non-empty list of binary names installed by the package       |
 | `examples`   | no       | List of example objects (see below)                           |
+| `repo`       | no       | GitHub `owner/name`, only if PyPI links to the wrong repo or none |
+
+`version`, `last_release` and `metrics` are filled in by the weekly sync. Please don't add or edit
+them in pull requests.
 
 > **Tip:** The package name key is what gets passed to `uvx --from <package>`. If the binary name
 > differs from the package name (e.g. package `qrcode` installs binary `qr`), make sure `execs`
@@ -219,7 +223,7 @@ To run the same validation locally before opening a PR:
 
 ```bash
 uv run scripts/checks.py
-uv run --with httpx python -m unittest discover -s tests -v
+uv run --with httpx --with jinja2 --with jsonschema python -m unittest discover -s tests -v
 uv run scripts/test_clients.py --diff origin/main --output output.log
 uv run scripts/readme.py
 ```

@@ -17,7 +17,16 @@
             }
           ],
           "version": "0.86.2",
-          "last_release": "2026-02-12"
+          "last_release": "2026-02-12",
+          "metrics": {
+            "first_release": "2023-06-08",
+            "downloads": 228043,
+            "license": "Apache-2.0",
+            "stars": 50571,
+            "contributors": 182,
+            "open_prs": 622,
+            "labels": []
+          }
         },
         "dvc": {
           "description": "Command-line tool for version control over data used in machine learning projects",
@@ -26,7 +35,16 @@
             "dvc"
           ],
           "version": "3.67.1",
-          "last_release": "2026-03-31"
+          "last_release": "2026-03-31",
+          "metrics": {
+            "first_release": "2017-05-05",
+            "downloads": 1895803,
+            "license": "Apache-2.0",
+            "stars": 16069,
+            "contributors": 337,
+            "open_prs": 61,
+            "labels": []
+          }
         },
         "llm": {
           "description": "Run prompts and conversations with hosted or local language models",
@@ -40,7 +58,16 @@
             }
           ],
           "version": "0.38",
-          "last_release": "2026-11-17"
+          "last_release": "2026-11-17",
+          "metrics": {
+            "first_release": "2023-04-01",
+            "downloads": 906650,
+            "license": "Apache-2.0",
+            "stars": 12983,
+            "contributors": 109,
+            "open_prs": 510,
+            "labels": []
+          }
         },
         "mlflow": {
           "description": "Open source platform for managing the end-to-end machine learning lifecycle",
@@ -49,7 +76,16 @@
             "mlflow"
           ],
           "version": "3.19.0",
-          "last_release": "2026-12-21"
+          "last_release": "2026-12-21",
+          "metrics": {
+            "first_release": "2018-06-04",
+            "downloads": 22811090,
+            "license": "Apache-2.0",
+            "stars": 29375,
+            "contributors": 1321,
+            "open_prs": 282,
+            "labels": []
+          }
         },
         "orbi-cli": {
           "description": "Run a self-hosted coding agent on GitHub issues: label one ai-ready and it writes the code, opens a PR, reviews it in a separate session, merges, and tags a release",
@@ -68,7 +104,16 @@
             }
           ],
           "version": "0.7.93",
-          "last_release": "2026-12-18"
+          "last_release": "2026-12-18",
+          "metrics": {
+            "first_release": "2026-09-15",
+            "downloads": 5835,
+            "license": "AGPL-3.0",
+            "stars": 273,
+            "contributors": 22,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "rote-cli": {
           "description": "Compile an AI agent skill into a typed, deterministic pipeline with per-step tests",
@@ -87,7 +132,16 @@
             }
           ],
           "version": "0.19.4",
-          "last_release": "2026-10-30"
+          "last_release": "2026-10-30",
+          "metrics": {
+            "first_release": "2026-07-03",
+            "downloads": 277,
+            "license": "Apache-2.0",
+            "stars": 9,
+            "contributors": 2,
+            "open_prs": 2,
+            "labels": []
+          }
         }
       }
     },
@@ -125,7 +179,18 @@
             }
           ],
           "version": "2.2.0",
-          "last_release": "2025-12-15"
+          "last_release": "2025-12-15",
+          "metrics": {
+            "first_release": "2011-04-17",
+            "downloads": 512704,
+            "license": "MIT",
+            "stars": 6424,
+            "contributors": 125,
+            "open_prs": 50,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "genokeeper": {
           "description": "Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device",
@@ -144,7 +209,18 @@
             }
           ],
           "version": "0.3.1",
-          "last_release": "2026-12-17"
+          "last_release": "2026-12-17",
+          "metrics": {
+            "first_release": "2026-11-11",
+            "downloads": 268,
+            "license": "AGPL-3.0",
+            "stars": 3,
+            "contributors": 3,
+            "open_prs": 3,
+            "labels": [
+              "New"
+            ]
+          }
         },
         "jc": {
           "description": "Convert command output and file formats to structured JSON",
@@ -158,7 +234,16 @@
             }
           ],
           "version": "1.26.3",
-          "last_release": "2026-11-29"
+          "last_release": "2026-11-29",
+          "metrics": {
+            "first_release": "2019-10-17",
+            "downloads": 620953,
+            "license": "MIT",
+            "stars": 8726,
+            "contributors": 99,
+            "open_prs": 15,
+            "labels": []
+          }
         },
         "jello": {
           "description": "Filter JSON and JSON Lines using Python expressions",
@@ -172,7 +257,16 @@
             }
           ],
           "version": "2.1.0",
-          "last_release": "2026-12-06"
+          "last_release": "2026-12-06",
+          "metrics": {
+            "first_release": "2020-03-24",
+            "downloads": 5482,
+            "license": "MIT",
+            "stars": 536,
+            "contributors": 6,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "visidata": {
           "description": "Interactive multitool for exploring, analyzing, and converting datasets in the terminal",
@@ -188,7 +282,16 @@
             }
           ],
           "version": "3.5.1",
-          "last_release": "2026-12-14"
+          "last_release": "2026-12-14",
+          "metrics": {
+            "first_release": "2017-01-04",
+            "downloads": 34355,
+            "license": "GPL-3.0",
+            "stars": 9544,
+            "contributors": 131,
+            "open_prs": 3,
+            "labels": []
+          }
         }
       }
     },
@@ -208,7 +311,16 @@
             }
           ],
           "version": "0.65.7",
-          "last_release": "2026-12-08"
+          "last_release": "2026-12-08",
+          "metrics": {
+            "first_release": "2017-11-13",
+            "downloads": 238407,
+            "license": "Apache-2.0",
+            "stars": 11849,
+            "contributors": 130,
+            "open_prs": 194,
+            "labels": []
+          }
         },
         "fake2db": {
           "description": "Fake2db is a fake database generator for testing purposes.",
@@ -217,7 +329,18 @@
             "fake2db"
           ],
           "version": "0.5.4",
-          "last_release": "2018-02-09"
+          "last_release": "2018-02-09",
+          "metrics": {
+            "first_release": "2014-12-15",
+            "downloads": 160,
+            "license": "GPL-2.0",
+            "stars": 2339,
+            "contributors": 18,
+            "open_prs": 0,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "harlequin": {
           "description": "The SQL IDE for your terminal. A TUI for DuckDB, SQLite, Postgres, and more",
@@ -226,7 +349,16 @@
             "harlequin"
           ],
           "version": "2.18.0",
-          "last_release": "2026-11-25"
+          "last_release": "2026-11-25",
+          "metrics": {
+            "first_release": "2023-05-02",
+            "downloads": 44925,
+            "license": "MIT",
+            "stars": 6572,
+            "contributors": 28,
+            "open_prs": 34,
+            "labels": []
+          }
         },
         "iredis": {
           "description": "Iredis is a Redis terminal client with auto-completion and syntax highlighting.",
@@ -235,7 +367,16 @@
             "iredis"
           ],
           "version": "1.16.1",
-          "last_release": "2026-03-27"
+          "last_release": "2026-03-27",
+          "metrics": {
+            "first_release": "2019-08-08",
+            "downloads": 11248,
+            "license": "BSD-3-Clause",
+            "stars": 2764,
+            "contributors": 39,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "litecli": {
           "description": "Litecli is a command line interface for SQLite with auto-completion and syntax highlighting.",
@@ -244,7 +385,16 @@
             "litecli"
           ],
           "version": "1.17.1",
-          "last_release": "2026-01-31"
+          "last_release": "2026-01-31",
+          "metrics": {
+            "first_release": "2018-05-13",
+            "downloads": 83732,
+            "license": "BSD-3-Clause",
+            "stars": 3323,
+            "contributors": 39,
+            "open_prs": 21,
+            "labels": []
+          }
         },
         "mycli": {
           "description": "Mycli is a command line interface for MySQL with auto-completion and syntax highlighting.",
@@ -253,7 +403,16 @@
             "mycli"
           ],
           "version": "2.33.3",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2015-07-26",
+            "downloads": 92549,
+            "license": "BSD-3-Clause",
+            "stars": 12013,
+            "contributors": 168,
+            "open_prs": 14,
+            "labels": []
+          }
         },
         "peewee": {
           "description": "Generate Peewee model code by introspecting existing databases",
@@ -268,7 +427,16 @@
             }
           ],
           "version": "4.5.3",
-          "last_release": "2026-10-07"
+          "last_release": "2026-10-07",
+          "metrics": {
+            "first_release": "2010-10-18",
+            "downloads": 42339217,
+            "license": "MIT",
+            "stars": 12022,
+            "contributors": 165,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "pgcli": {
           "description": "Pgcli is a command line interface for PostgreSQL with auto-completion and syntax highlighting.",
@@ -277,7 +445,16 @@
             "pgcli"
           ],
           "version": "4.7.1",
-          "last_release": "2026-09-20"
+          "last_release": "2026-09-20",
+          "metrics": {
+            "first_release": "2015-02-09",
+            "downloads": 289405,
+            "license": "BSD-3-Clause",
+            "stars": 13462,
+            "contributors": 217,
+            "open_prs": 35,
+            "labels": []
+          }
         },
         "sqlfluff": {
           "description": "Lint and format SQL across multiple dialects",
@@ -291,7 +468,16 @@
             }
           ],
           "version": "4.6.1",
-          "last_release": "2026-12-17"
+          "last_release": "2026-12-17",
+          "metrics": {
+            "first_release": "2018-11-07",
+            "downloads": 12117425,
+            "license": "MIT",
+            "stars": 10072,
+            "contributors": 822,
+            "open_prs": 53,
+            "labels": []
+          }
         },
         "sqlite-utils": {
           "description": "Python CLI utility and library for manipulating SQLite databases",
@@ -300,7 +486,16 @@
             "sqlite-utils"
           ],
           "version": "4.4",
-          "last_release": "2026-12-14"
+          "last_release": "2026-12-14",
+          "metrics": {
+            "first_release": "2018-07-29",
+            "downloads": 1597560,
+            "license": "Apache-2.0",
+            "stars": 2293,
+            "contributors": 82,
+            "open_prs": 136,
+            "labels": []
+          }
         },
         "sqlparse": {
           "description": "Sqlparse is a non-validating SQL parser for Python.",
@@ -315,7 +510,16 @@
             }
           ],
           "version": "0.6.1",
-          "last_release": "2026-11-01"
+          "last_release": "2026-11-01",
+          "metrics": {
+            "first_release": "2012-04-20",
+            "downloads": 130400978,
+            "license": "BSD-3-Clause",
+            "stars": 4023,
+            "contributors": 129,
+            "open_prs": 0,
+            "labels": []
+          }
         }
       }
     },
@@ -330,7 +534,16 @@
             "cement"
           ],
           "version": "3.0.16",
-          "last_release": "2026-07-13"
+          "last_release": "2026-07-13",
+          "metrics": {
+            "first_release": "2014-01-02",
+            "downloads": 403483,
+            "license": "BSD-3-Clause",
+            "stars": 1352,
+            "contributors": 57,
+            "open_prs": 8,
+            "labels": []
+          }
         },
         "cookiecutter": {
           "description": "Project template tool",
@@ -339,7 +552,16 @@
             "cookiecutter"
           ],
           "version": "2.7.1",
-          "last_release": "2026-03-04"
+          "last_release": "2026-03-04",
+          "metrics": {
+            "first_release": "2013-07-14",
+            "downloads": 8492596,
+            "license": "BSD-3-Clause",
+            "stars": 25202,
+            "contributors": 333,
+            "open_prs": 114,
+            "labels": []
+          }
         },
         "copier": {
           "description": "Library for rendering project templates",
@@ -348,7 +570,16 @@
             "copier"
           ],
           "version": "9.19.1",
-          "last_release": "2026-10-13"
+          "last_release": "2026-10-13",
+          "metrics": {
+            "first_release": "2019-02-07",
+            "downloads": 2881515,
+            "license": "MIT",
+            "stars": 3799,
+            "contributors": 138,
+            "open_prs": 52,
+            "labels": []
+          }
         },
         "ipython": {
           "description": "Enhanced interactive Python shell",
@@ -358,7 +589,16 @@
             "ipython3"
           ],
           "version": "9.19.1",
-          "last_release": "2026-11-23"
+          "last_release": "2026-11-23",
+          "metrics": {
+            "first_release": "2007-01-05",
+            "downloads": 125266186,
+            "license": "BSD-3-Clause",
+            "stars": 16829,
+            "contributors": 1120,
+            "open_prs": 49,
+            "labels": []
+          }
         },
         "jupyter-core": {
           "description": "Core functionality for Jupyter projects",
@@ -375,7 +615,18 @@
             }
           ],
           "version": "5.9.1",
-          "last_release": "2025-10-16"
+          "last_release": "2025-10-16",
+          "metrics": {
+            "first_release": "2015-07-02",
+            "downloads": 116877681,
+            "license": "BSD-3-Clause",
+            "stars": 219,
+            "contributors": 72,
+            "open_prs": 19,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "pudb": {
           "description": "Full-screen, console-based visual debugger for Python",
@@ -384,7 +635,15 @@
             "pudb"
           ],
           "version": "2026.1",
-          "last_release": "2026-10-13"
+          "last_release": "2026-10-13",
+          "metrics": {
+            "first_release": "2009-06-09",
+            "downloads": 650435,
+            "stars": 3258,
+            "contributors": 107,
+            "open_prs": 22,
+            "labels": []
+          }
         },
         "typer": {
           "description": "Build CLI applications",
@@ -393,7 +652,16 @@
             "typer"
           ],
           "version": "0.29.5",
-          "last_release": "2026-12-18"
+          "last_release": "2026-12-18",
+          "metrics": {
+            "first_release": "2019-12-20",
+            "downloads": 335449121,
+            "license": "MIT",
+            "stars": 20616,
+            "contributors": 107,
+            "open_prs": 49,
+            "labels": []
+          }
         }
       }
     },
@@ -414,7 +682,16 @@
             }
           ],
           "version": "3.11.4",
-          "last_release": "2026-11-25"
+          "last_release": "2026-11-25",
+          "metrics": {
+            "first_release": "2008-02-18",
+            "downloads": 127158502,
+            "license": "BSD-3-Clause",
+            "stars": 4261,
+            "contributors": 210,
+            "open_prs": 18,
+            "labels": []
+          }
         },
         "packready": {
           "description": "Check documentation folders for missing linked files and images before going offline",
@@ -429,7 +706,18 @@
             }
           ],
           "version": "0.4.0",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2026-12-19",
+            "downloads": 312,
+            "license": "MIT",
+            "stars": 0,
+            "contributors": 21,
+            "open_prs": 3,
+            "labels": [
+              "New"
+            ]
+          }
         },
         "pdoc": {
           "description": "Auto-generate API documentation for Python projects",
@@ -438,7 +726,18 @@
             "pdoc"
           ],
           "version": "16.0.0",
-          "last_release": "2025-10-27"
+          "last_release": "2025-10-27",
+          "metrics": {
+            "first_release": "2013-08-09",
+            "downloads": 1098021,
+            "license": "MIT-0",
+            "stars": 2530,
+            "contributors": 68,
+            "open_prs": 34,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "sphinx": {
           "description": "Build project and API documentation in multiple output formats",
@@ -455,7 +754,15 @@
             }
           ],
           "version": "9.2.0",
-          "last_release": "2026-10-21"
+          "last_release": "2026-10-21",
+          "metrics": {
+            "first_release": "2008-03-21",
+            "downloads": 20450885,
+            "stars": 8131,
+            "contributors": 921,
+            "open_prs": 365,
+            "labels": []
+          }
         }
       }
     },
@@ -470,7 +777,18 @@
             "easyocr"
           ],
           "version": "1.7.2",
-          "last_release": "2024-09-24"
+          "last_release": "2024-09-24",
+          "metrics": {
+            "first_release": "2020-04-23",
+            "downloads": 2052066,
+            "license": "Apache-2.0",
+            "stars": 30240,
+            "contributors": 131,
+            "open_prs": 77,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "html2text": {
           "description": "Convert HTML to Markdown-formatted text",
@@ -479,7 +797,18 @@
             "html2text"
           ],
           "version": "2025.4.15",
-          "last_release": "2025-04-15"
+          "last_release": "2025-04-15",
+          "metrics": {
+            "first_release": "2008-12-14",
+            "downloads": 15793313,
+            "license": "GPL-3.0",
+            "stars": 2179,
+            "contributors": 82,
+            "open_prs": 58,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "img2pdf": {
           "description": "Convert raster images to PDF without unnecessary re-encoding",
@@ -493,7 +822,14 @@
             }
           ],
           "version": "0.6.3",
-          "last_release": "2025-11-05"
+          "last_release": "2025-11-05",
+          "metrics": {
+            "first_release": "2014-09-07",
+            "downloads": 3653072,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "markitdown": {
           "description": "Convert documents and other file formats to Markdown",
@@ -508,7 +844,16 @@
             }
           ],
           "version": "0.1.10",
-          "last_release": "2026-12-03"
+          "last_release": "2026-12-03",
+          "metrics": {
+            "first_release": "2024-11-13",
+            "downloads": 37217155,
+            "license": "MIT",
+            "stars": 203842,
+            "contributors": 136,
+            "open_prs": 611,
+            "labels": []
+          }
         },
         "ocrmypdf": {
           "description": "Add a searchable OCR text layer to scanned PDF files",
@@ -522,7 +867,16 @@
             }
           ],
           "version": "17.15.1",
-          "last_release": "2026-12-06"
+          "last_release": "2026-12-06",
+          "metrics": {
+            "first_release": "2015-08-22",
+            "downloads": 1252248,
+            "license": "MPL-2.0",
+            "stars": 35599,
+            "contributors": 147,
+            "open_prs": 15,
+            "labels": []
+          }
         },
         "textract": {
           "description": "Extract text from various document formats",
@@ -531,7 +885,16 @@
             "textract"
           ],
           "version": "2.1.0",
-          "last_release": "2026-09-01"
+          "last_release": "2026-09-01",
+          "metrics": {
+            "first_release": "2014-07-04",
+            "downloads": 384141,
+            "license": "MIT",
+            "stars": 4754,
+            "contributors": 50,
+            "open_prs": 8,
+            "labels": []
+          }
         }
       }
     },
@@ -558,7 +921,18 @@
             }
           ],
           "version": "3.2.4",
-          "last_release": "2024-11-01"
+          "last_release": "2024-11-01",
+          "metrics": {
+            "first_release": "2012-02-25",
+            "downloads": 733837,
+            "license": "BSD-3-Clause",
+            "stars": 38766,
+            "contributors": 173,
+            "open_prs": 190,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "mitmproxy": {
           "description": "Free and open source interactive HTTPS proxy for penetration testers and software developers",
@@ -569,7 +943,16 @@
             "mitmweb"
           ],
           "version": "12.3.2",
-          "last_release": "2026-12-15"
+          "last_release": "2026-12-15",
+          "metrics": {
+            "first_release": "2012-04-09",
+            "downloads": 3988179,
+            "license": "MIT",
+            "stars": 47881,
+            "contributors": 646,
+            "open_prs": 237,
+            "labels": []
+          }
         },
         "posting": {
           "description": "Terminal HTTP client with saved request collections and OpenAPI imports",
@@ -584,7 +967,16 @@
             }
           ],
           "version": "2.11.1",
-          "last_release": "2026-10-05"
+          "last_release": "2026-10-05",
+          "metrics": {
+            "first_release": "2024-06-02",
+            "downloads": 63450,
+            "license": "Apache-2.0",
+            "stars": 12708,
+            "contributors": 34,
+            "open_prs": 23,
+            "labels": []
+          }
         },
         "websockets": {
           "description": "Library for building WebSocket servers and clients",
@@ -593,7 +985,16 @@
             "websockets"
           ],
           "version": "17.4",
-          "last_release": "2026-10-30"
+          "last_release": "2026-10-30",
+          "metrics": {
+            "first_release": "2013-11-14",
+            "downloads": 614778253,
+            "license": "BSD-3-Clause",
+            "stars": 5753,
+            "contributors": 93,
+            "open_prs": 3,
+            "labels": []
+          }
         }
       }
     },
@@ -614,7 +1015,16 @@
             }
           ],
           "version": "6.1.4",
-          "last_release": "2026-12-02"
+          "last_release": "2026-12-02",
+          "metrics": {
+            "first_release": "2010-05-17",
+            "downloads": 56174156,
+            "license": "BSD-3-Clause",
+            "stars": 90316,
+            "contributors": 3561,
+            "open_prs": 570,
+            "labels": []
+          }
         },
         "fastapi[standard]": {
           "description": "Modern, fast web framework for building APIs",
@@ -623,7 +1033,16 @@
             "fastapi"
           ],
           "version": "0.168.4",
-          "last_release": "2026-12-21"
+          "last_release": "2026-12-21",
+          "metrics": {
+            "first_release": "2018-12-08",
+            "downloads": 585905263,
+            "license": "MIT",
+            "stars": 105670,
+            "contributors": 907,
+            "open_prs": 41,
+            "labels": []
+          }
         },
         "flask": {
           "description": "Lightweight WSGI web application framework",
@@ -632,7 +1051,16 @@
             "flask"
           ],
           "version": "3.1.3",
-          "last_release": "2026-02-19"
+          "last_release": "2026-02-19",
+          "metrics": {
+            "first_release": "2010-04-16",
+            "downloads": 157503322,
+            "license": "BSD-3-Clause",
+            "stars": 73720,
+            "contributors": 864,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "uvicorn": {
           "description": "Lightning-fast ASGI server",
@@ -641,7 +1069,16 @@
             "uvicorn"
           ],
           "version": "0.58.0",
-          "last_release": "2026-12-16"
+          "last_release": "2026-12-16",
+          "metrics": {
+            "first_release": "2017-06-05",
+            "downloads": 800296525,
+            "license": "BSD-3-Clause",
+            "stars": 11228,
+            "contributors": 232,
+            "open_prs": 87,
+            "labels": []
+          }
         }
       }
     },
@@ -656,7 +1093,16 @@
             "black"
           ],
           "version": "26.12.0",
-          "last_release": "2026-12-06"
+          "last_release": "2026-12-06",
+          "metrics": {
+            "first_release": "2018-03-14",
+            "downloads": 110304643,
+            "license": "MIT",
+            "stars": 42348,
+            "contributors": 699,
+            "open_prs": 86,
+            "labels": []
+          }
         },
         "coverage": {
           "description": "Code coverage measurement",
@@ -666,7 +1112,16 @@
             "coverage3"
           ],
           "version": "7.18.0",
-          "last_release": "2026-11-29"
+          "last_release": "2026-11-29",
+          "metrics": {
+            "first_release": "2009-05-16",
+            "downloads": 379201960,
+            "license": "Apache-2.0",
+            "stars": 3441,
+            "contributors": 253,
+            "open_prs": 73,
+            "labels": []
+          }
         },
         "deptry": {
           "description": "Check Python projects for dependency declaration issues",
@@ -680,7 +1135,16 @@
             }
           ],
           "version": "0.25.1",
-          "last_release": "2026-03-18"
+          "last_release": "2026-03-18",
+          "metrics": {
+            "first_release": "2022-09-02",
+            "downloads": 15460649,
+            "license": "MIT",
+            "stars": 1523,
+            "contributors": 16,
+            "open_prs": 35,
+            "labels": []
+          }
         },
         "mypy": {
           "description": "Optional static typing for Python",
@@ -689,7 +1153,15 @@
             "mypy"
           ],
           "version": "2.5.0",
-          "last_release": "2026-12-16"
+          "last_release": "2026-12-16",
+          "metrics": {
+            "first_release": "2009-09-09",
+            "downloads": 206433769,
+            "stars": 20786,
+            "contributors": 883,
+            "open_prs": 617,
+            "labels": []
+          }
         },
         "nox": {
           "description": "Flexible test automation",
@@ -699,7 +1171,16 @@
             "tox-to-nox"
           ],
           "version": "2026.10.20",
-          "last_release": "2026-10-20"
+          "last_release": "2026-10-20",
+          "metrics": {
+            "first_release": "2018-08-24",
+            "downloads": 4292295,
+            "license": "Apache-2.0",
+            "stars": 1574,
+            "contributors": 164,
+            "open_prs": 40,
+            "labels": []
+          }
         },
         "pre-commit": {
           "description": "Framework for managing and maintaining multi-language git hooks",
@@ -708,7 +1189,16 @@
             "pre-commit"
           ],
           "version": "4.7.0",
-          "last_release": "2026-10-12"
+          "last_release": "2026-10-12",
+          "metrics": {
+            "first_release": "2014-06-17",
+            "downloads": 159209607,
+            "license": "MIT",
+            "stars": 15746,
+            "contributors": 168,
+            "open_prs": 9,
+            "labels": []
+          }
         },
         "pyright": {
           "description": "Static type checker for Python",
@@ -720,7 +1210,15 @@
             "pyright-python-langserver"
           ],
           "version": "1.1.414",
-          "last_release": "2026-09-10"
+          "last_release": "2026-09-10",
+          "metrics": {
+            "first_release": "2021-06-20",
+            "downloads": 61059658,
+            "stars": 15792,
+            "contributors": 169,
+            "open_prs": 160,
+            "labels": []
+          }
         },
         "pytest": {
           "description": "Testing framework",
@@ -730,7 +1228,16 @@
             "py.test"
           ],
           "version": "9.2.0",
-          "last_release": "2026-10-27"
+          "last_release": "2026-10-27",
+          "metrics": {
+            "first_release": "2010-11-25",
+            "downloads": 1065236930,
+            "license": "MIT",
+            "stars": 15015,
+            "contributors": 1237,
+            "open_prs": 295,
+            "labels": []
+          }
         },
         "ruff": {
           "description": "An extremely fast Python linter",
@@ -739,7 +1246,16 @@
             "ruff"
           ],
           "version": "0.17.8",
-          "last_release": "2026-12-17"
+          "last_release": "2026-12-17",
+          "metrics": {
+            "first_release": "2022-08-27",
+            "downloads": 488373138,
+            "license": "MIT",
+            "stars": 52154,
+            "contributors": 1058,
+            "open_prs": 628,
+            "labels": []
+          }
         },
         "schemathesis": {
           "description": "Property-based testing for APIs",
@@ -749,7 +1265,16 @@
             "st"
           ],
           "version": "4.36.4",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2019-08-26",
+            "downloads": 7278075,
+            "license": "MIT",
+            "stars": 3926,
+            "contributors": 94,
+            "open_prs": 6,
+            "labels": []
+          }
         },
         "tavern": {
           "description": "pytest plugin, command-line tool, and Python library for automated testing of APIs",
@@ -758,7 +1283,16 @@
             "tavern-ci"
           ],
           "version": "4.0.2",
-          "last_release": "2026-12-20"
+          "last_release": "2026-12-20",
+          "metrics": {
+            "first_release": "2017-11-08",
+            "downloads": 257406,
+            "license": "MIT",
+            "stars": 1169,
+            "contributors": 73,
+            "open_prs": 5,
+            "labels": []
+          }
         },
         "tox": {
           "description": "Automate and standardize testing",
@@ -767,7 +1301,16 @@
             "tox"
           ],
           "version": "4.71.1",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2010-07-12",
+            "downloads": 15286216,
+            "license": "MIT",
+            "stars": 3992,
+            "contributors": 242,
+            "open_prs": 29,
+            "labels": []
+          }
         },
         "ty": {
           "description": "An extremely fast Python type checker and language server",
@@ -776,7 +1319,16 @@
             "ty"
           ],
           "version": "1.5.0",
-          "last_release": "2026-12-17"
+          "last_release": "2026-12-17",
+          "metrics": {
+            "first_release": "2025-04-30",
+            "downloads": 62475637,
+            "license": "MIT",
+            "stars": 20734,
+            "contributors": 58,
+            "open_prs": 16,
+            "labels": []
+          }
         },
         "vulture": {
           "description": "Find unused code in Python projects",
@@ -790,7 +1342,16 @@
             }
           ],
           "version": "2.16",
-          "last_release": "2026-03-25"
+          "last_release": "2026-03-25",
+          "metrics": {
+            "first_release": "2012-03-17",
+            "downloads": 19633903,
+            "license": "MIT",
+            "stars": 5061,
+            "contributors": 54,
+            "open_prs": 51,
+            "labels": []
+          }
         },
         "check-jsonschema": {
           "description": "Validate JSON and YAML files against JSON Schema",
@@ -805,7 +1366,15 @@
             }
           ],
           "version": "0.40.0",
-          "last_release": "2026-11-28"
+          "last_release": "2026-11-28",
+          "metrics": {
+            "first_release": "2021-01-08",
+            "downloads": 4066224,
+            "stars": 363,
+            "contributors": 37,
+            "open_prs": 7,
+            "labels": []
+          }
         }
       }
     },
@@ -825,7 +1394,16 @@
             }
           ],
           "version": "1.21.0",
-          "last_release": "2026-11-26"
+          "last_release": "2026-11-26",
+          "metrics": {
+            "first_release": "2022-04-09",
+            "downloads": 8561055,
+            "license": "Apache-2.0",
+            "stars": 15470,
+            "contributors": 86,
+            "open_prs": 14,
+            "labels": []
+          }
         },
         "scalene": {
           "description": "Profile CPU, GPU, and memory usage in Python programs",
@@ -839,7 +1417,16 @@
             }
           ],
           "version": "2.4.0",
-          "last_release": "2026-10-23"
+          "last_release": "2026-10-23",
+          "metrics": {
+            "first_release": "2019-12-17",
+            "downloads": 265820,
+            "license": "Apache-2.0",
+            "stars": 13592,
+            "contributors": 70,
+            "open_prs": 5,
+            "labels": []
+          }
         }
       }
     },
@@ -859,7 +1446,16 @@
             }
           ],
           "version": "1.8.8",
-          "last_release": "2026-12-12"
+          "last_release": "2026-12-12",
+          "metrics": {
+            "first_release": "2023-04-14",
+            "downloads": 949443,
+            "license": "MIT",
+            "stars": 640,
+            "contributors": 48,
+            "open_prs": 4,
+            "labels": []
+          }
         },
         "commitizen": {
           "description": "Standardize commit messages, version bumps, and changelogs",
@@ -874,7 +1470,16 @@
             }
           ],
           "version": "4.20.6",
-          "last_release": "2026-12-21"
+          "last_release": "2026-12-21",
+          "metrics": {
+            "first_release": "2017-11-08",
+            "downloads": 3955038,
+            "license": "MIT",
+            "stars": 3564,
+            "contributors": 192,
+            "open_prs": 68,
+            "labels": []
+          }
         },
         "pipx": {
           "description": "Install and run Python applications in isolated environments",
@@ -883,7 +1488,16 @@
             "pipx"
           ],
           "version": "1.22.0",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2017-07-27",
+            "downloads": 3405731,
+            "license": "MIT",
+            "stars": 13077,
+            "contributors": 293,
+            "open_prs": 13,
+            "labels": []
+          }
         },
         "poetry": {
           "description": "Python packaging and dependency management",
@@ -892,7 +1506,16 @@
             "poetry"
           ],
           "version": "2.5.3",
-          "last_release": "2026-12-08"
+          "last_release": "2026-12-08",
+          "metrics": {
+            "first_release": "2018-02-28",
+            "downloads": 44634164,
+            "license": "MIT",
+            "stars": 34365,
+            "contributors": 706,
+            "open_prs": 214,
+            "labels": []
+          }
         },
         "py2app": {
           "description": "Create standalone Mac OS X applications",
@@ -907,7 +1530,15 @@
             }
           ],
           "version": "0.28.10",
-          "last_release": "2026-02-13"
+          "last_release": "2026-02-13",
+          "metrics": {
+            "first_release": "2006-07-11",
+            "downloads": 28108,
+            "stars": 426,
+            "contributors": 31,
+            "open_prs": 17,
+            "labels": []
+          }
         },
         "pyarmor": {
           "description": "Tool for obfuscating Python scripts",
@@ -919,7 +1550,15 @@
             "pyarmor-auth"
           ],
           "version": "9.3.2",
-          "last_release": "2026-12-18"
+          "last_release": "2026-12-18",
+          "metrics": {
+            "first_release": "2014-11-03",
+            "downloads": 373890,
+            "stars": 5236,
+            "contributors": 40,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "pyinstaller": {
           "description": "Convert Python programs into stand-alone executables",
@@ -939,7 +1578,15 @@
             }
           ],
           "version": "6.22.3",
-          "last_release": "2026-09-12"
+          "last_release": "2026-09-12",
+          "metrics": {
+            "first_release": "2012-09-28",
+            "downloads": 11393246,
+            "stars": 13174,
+            "contributors": 507,
+            "open_prs": 21,
+            "labels": []
+          }
         },
         "shiv": {
           "description": "Build fully self-contained Python zipapps",
@@ -949,7 +1596,18 @@
             "shiv-info"
           ],
           "version": "1.0.8",
-          "last_release": "2024-11-01"
+          "last_release": "2024-11-01",
+          "metrics": {
+            "first_release": "2018-03-16",
+            "downloads": 409356,
+            "license": "BSD-2-Clause",
+            "stars": 1951,
+            "contributors": 45,
+            "open_prs": 19,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "uv": {
           "description": "Extremely fast Python package installer and resolver, written in Rust",
@@ -958,7 +1616,16 @@
             "uv"
           ],
           "version": "0.14.0",
-          "last_release": "2026-12-17"
+          "last_release": "2026-12-17",
+          "metrics": {
+            "first_release": "2024-02-15",
+            "downloads": 207324706,
+            "license": "Apache-2.0",
+            "stars": 93677,
+            "contributors": 622,
+            "open_prs": 787,
+            "labels": []
+          }
         },
         "uv-upsync": {
           "description": "uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml",
@@ -967,7 +1634,16 @@
             "uv-upsync"
           ],
           "version": "2.5.1",
-          "last_release": "2026-12-13"
+          "last_release": "2026-12-13",
+          "metrics": {
+            "first_release": "2025-10-28",
+            "downloads": 875,
+            "license": "MIT",
+            "stars": 8,
+            "contributors": 2,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "wheelgap": {
           "description": "Find dependencies in a lockfile that have no prebuilt wheel for your target platform (ARM, Alpine, Windows ARM, free-threaded Python)",
@@ -981,7 +1657,18 @@
             }
           ],
           "version": "0.19.0",
-          "last_release": "2026-12-06"
+          "last_release": "2026-12-06",
+          "metrics": {
+            "first_release": "2026-11-08",
+            "downloads": 2360,
+            "license": "MIT",
+            "stars": 14,
+            "contributors": 91,
+            "open_prs": 7,
+            "labels": [
+              "New"
+            ]
+          }
         }
       }
     },
@@ -1003,7 +1690,16 @@
             }
           ],
           "version": "1.9.4",
-          "last_release": "2026-02-25"
+          "last_release": "2026-02-25",
+          "metrics": {
+            "first_release": "2015-03-23",
+            "downloads": 32757013,
+            "license": "Apache-2.0",
+            "stars": 8442,
+            "contributors": 197,
+            "open_prs": 64,
+            "labels": []
+          }
         },
         "detect-secrets": {
           "description": "Enterprise-friendly CLI for auditing, detecting, and preventing secrets in code",
@@ -1012,7 +1708,18 @@
             "detect-secrets"
           ],
           "version": "1.5.0",
-          "last_release": "2024-05-06"
+          "last_release": "2024-05-06",
+          "metrics": {
+            "first_release": "2018-04-05",
+            "downloads": 12949892,
+            "license": "Apache-2.0",
+            "stars": 4697,
+            "contributors": 89,
+            "open_prs": 108,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "fsociety": {
           "description": "Modular penetration testing framework",
@@ -1021,7 +1728,18 @@
             "fsociety"
           ],
           "version": "3.2.9",
-          "last_release": "2023-06-16"
+          "last_release": "2023-06-16",
+          "metrics": {
+            "first_release": "2020-05-17",
+            "downloads": 873,
+            "license": "MIT",
+            "stars": 1909,
+            "contributors": 12,
+            "open_prs": 14,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "iotaudit": {
           "description": "Audit your own smart home devices: who they talk to, unencrypted traffic, open ports, default passwords, known CVEs and UPnP port forwards, with an A to F grade and an HTML report",
@@ -1036,7 +1754,18 @@
             }
           ],
           "version": "0.1.50",
-          "last_release": "2026-12-21"
+          "last_release": "2026-12-21",
+          "metrics": {
+            "first_release": "2026-10-23",
+            "downloads": 3799,
+            "license": "MIT",
+            "stars": 19,
+            "contributors": 2,
+            "open_prs": 0,
+            "labels": [
+              "New"
+            ]
+          }
         },
         "pip-audit": {
           "description": "Audit Python dependencies for known vulnerabilities",
@@ -1050,7 +1779,16 @@
             }
           ],
           "version": "2.10.1",
-          "last_release": "2026-06-10"
+          "last_release": "2026-06-10",
+          "metrics": {
+            "first_release": "2021-09-16",
+            "downloads": 45728893,
+            "license": "Apache-2.0",
+            "stars": 1431,
+            "contributors": 45,
+            "open_prs": 10,
+            "labels": []
+          }
         },
         "scapy": {
           "description": "Packet manipulation program",
@@ -1059,7 +1797,16 @@
             "scapy"
           ],
           "version": "2.8.0",
-          "last_release": "2026-10-02"
+          "last_release": "2026-10-02",
+          "metrics": {
+            "first_release": "2013-10-12",
+            "downloads": 3711391,
+            "license": "GPL-2.0",
+            "stars": 12751,
+            "contributors": 587,
+            "open_prs": 104,
+            "labels": []
+          }
         },
         "sqlmap": {
           "description": "Automatic SQL injection and database takeover tool",
@@ -1068,7 +1815,15 @@
             "sqlmap"
           ],
           "version": "1.10.12",
-          "last_release": "2026-12-03"
+          "last_release": "2026-12-03",
+          "metrics": {
+            "first_release": "2016-08-01",
+            "downloads": 76656,
+            "stars": 39311,
+            "contributors": 168,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "uncompyle6": {
           "description": "Native Python cross-version decompiler that translates Python bytecode back into equivalent Python source code",
@@ -1077,7 +1832,18 @@
             "uncompyle6"
           ],
           "version": "3.9.3",
-          "last_release": "2025-09-29"
+          "last_release": "2025-09-29",
+          "metrics": {
+            "first_release": "2015-12-25",
+            "downloads": 218507,
+            "license": "GPL-3.0",
+            "stars": 4340,
+            "contributors": 40,
+            "open_prs": 6,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "zizmor": {
           "description": "Find security problems in GitHub Actions workflows",
@@ -1092,7 +1858,16 @@
             }
           ],
           "version": "1.33.1",
-          "last_release": "2026-11-22"
+          "last_release": "2026-11-22",
+          "metrics": {
+            "first_release": "2024-12-06",
+            "downloads": 14600219,
+            "license": "MIT",
+            "stars": 7378,
+            "contributors": 120,
+            "open_prs": 34,
+            "labels": []
+          }
         }
       }
     },
@@ -1103,6 +1878,7 @@
         "ansible": {
           "description": "Automation tool for IT infrastructure",
           "url": "https://www.ansible.com/",
+          "repo": "ansible/ansible",
           "execs": [
             "ansible-community"
           ],
@@ -1113,7 +1889,16 @@
             }
           ],
           "version": "15.1.0",
-          "last_release": "2026-12-01"
+          "last_release": "2026-12-01",
+          "metrics": {
+            "first_release": "2013-02-12",
+            "downloads": 9278731,
+            "license": "GPL-3.0",
+            "stars": 71951,
+            "contributors": 6972,
+            "open_prs": 395,
+            "labels": []
+          }
         },
         "awscli": {
           "description": "Official command-line interface for Amazon Web Services",
@@ -1122,7 +1907,15 @@
             "aws"
           ],
           "version": "1.46.3",
-          "last_release": "2026-11-05"
+          "last_release": "2026-11-05",
+          "metrics": {
+            "first_release": "2012-12-21",
+            "downloads": 85247325,
+            "stars": 17433,
+            "contributors": 547,
+            "open_prs": 353,
+            "labels": []
+          }
         },
         "bpytop": {
           "description": "Resource monitor that shows usage and stats for processor, memory, disks, network, and processes",
@@ -1131,7 +1924,18 @@
             "bpytop"
           ],
           "version": "1.0.68",
-          "last_release": "2021-12-22"
+          "last_release": "2021-12-22",
+          "metrics": {
+            "first_release": "2020-08-23",
+            "downloads": 2838,
+            "license": "Apache-2.0",
+            "stars": 10927,
+            "contributors": 36,
+            "open_prs": 9,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "glances": {
           "description": "Cross-platform monitoring tool with curses or Web based interface",
@@ -1140,7 +1944,15 @@
             "glances"
           ],
           "version": "5.0.0",
-          "last_release": "2026-12-05"
+          "last_release": "2026-12-05",
+          "metrics": {
+            "first_release": "2013-08-10",
+            "downloads": 76713,
+            "stars": 34129,
+            "contributors": 321,
+            "open_prs": 23,
+            "labels": []
+          }
         },
         "platformio": {
           "description": "Open source ecosystem for IoT development with cross-platform IDE and unified debugger",
@@ -1150,7 +1962,16 @@
             "pio"
           ],
           "version": "6.2.0",
-          "last_release": "2026-09-05"
+          "last_release": "2026-09-05",
+          "metrics": {
+            "first_release": "2015-01-06",
+            "downloads": 1760539,
+            "license": "Apache-2.0",
+            "stars": 9720,
+            "contributors": 112,
+            "open_prs": 40,
+            "labels": []
+          }
         }
       }
     },
@@ -1165,7 +1986,15 @@
             "celery"
           ],
           "version": "5.7.0",
-          "last_release": "2026-11-05"
+          "last_release": "2026-11-05",
+          "metrics": {
+            "first_release": "2009-04-27",
+            "downloads": 57328122,
+            "stars": 29430,
+            "contributors": 1653,
+            "open_prs": 221,
+            "labels": []
+          }
         },
         "invoke": {
           "description": "Tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks",
@@ -1175,7 +2004,16 @@
             "inv"
           ],
           "version": "3.0.3",
-          "last_release": "2026-04-07"
+          "last_release": "2026-04-07",
+          "metrics": {
+            "first_release": "2013-03-17",
+            "downloads": 78518663,
+            "license": "BSD-2-Clause",
+            "stars": 4788,
+            "contributors": 63,
+            "open_prs": 131,
+            "labels": []
+          }
         },
         "plan": {
           "description": "Crontab file manager",
@@ -1184,7 +2022,17 @@
             "plan-quickstart"
           ],
           "version": "0.5",
-          "last_release": "2015-02-16"
+          "last_release": "2015-02-16",
+          "metrics": {
+            "first_release": "2014-06-20",
+            "downloads": 2459,
+            "stars": 1178,
+            "contributors": 7,
+            "open_prs": 3,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "prefect": {
           "description": "Workflow management system",
@@ -1193,7 +2041,16 @@
             "prefect"
           ],
           "version": "3.9.8",
-          "last_release": "2026-12-10"
+          "last_release": "2026-12-10",
+          "metrics": {
+            "first_release": "2019-03-24",
+            "downloads": 10606735,
+            "license": "Apache-2.0",
+            "stars": 24373,
+            "contributors": 569,
+            "open_prs": 94,
+            "labels": []
+          }
         },
         "rq": {
           "description": "Simple job queues for Python",
@@ -1204,7 +2061,15 @@
             "rqworker"
           ],
           "version": "3.1.0",
-          "last_release": "2026-12-10"
+          "last_release": "2026-12-10",
+          "metrics": {
+            "first_release": "2013-12-16",
+            "downloads": 10758715,
+            "stars": 10718,
+            "contributors": 391,
+            "open_prs": 88,
+            "labels": []
+          }
         },
         "trapyze": {
           "description": "Desktop launcher and scheduler for Python scripts, with a settings window per script, plans, a key vault and run history",
@@ -1227,7 +2092,18 @@
             }
           ],
           "version": "0.23.1",
-          "last_release": "2026-11-26"
+          "last_release": "2026-11-26",
+          "metrics": {
+            "first_release": "2026-11-19",
+            "downloads": 1261,
+            "license": "MIT",
+            "stars": 0,
+            "contributors": 2,
+            "open_prs": 0,
+            "labels": [
+              "New"
+            ]
+          }
         }
       }
     },
@@ -1238,6 +2114,7 @@
         "asciinema": {
           "description": "Terminal session recorder",
           "url": "https://asciinema.org",
+          "repo": "asciinema/asciinema",
           "execs": [
             "asciinema"
           ],
@@ -1256,7 +2133,18 @@
             }
           ],
           "version": "2.4.0",
-          "last_release": "2023-10-23"
+          "last_release": "2023-10-23",
+          "metrics": {
+            "first_release": "2013-10-06",
+            "downloads": 2025616,
+            "license": "GPL-3.0",
+            "stars": 18043,
+            "contributors": 66,
+            "open_prs": 9,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "doitlive": {
           "description": "Tool for live presentations in the terminal",
@@ -1265,7 +2153,16 @@
             "doitlive"
           ],
           "version": "5.2.1",
-          "last_release": "2026-02-16"
+          "last_release": "2026-02-16",
+          "metrics": {
+            "first_release": "2014-06-16",
+            "downloads": 405,
+            "license": "MIT",
+            "stars": 3575,
+            "contributors": 22,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "rich-cli": {
           "description": "Render rich text, Markdown, JSON, and syntax-highlighted code in the terminal",
@@ -1274,7 +2171,18 @@
             "rich"
           ],
           "version": "1.8.1",
-          "last_release": "2025-07-04"
+          "last_release": "2025-07-04",
+          "metrics": {
+            "first_release": "2022-01-22",
+            "downloads": 23881,
+            "license": "MIT",
+            "stars": 3781,
+            "contributors": 16,
+            "open_prs": 26,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "termtosvg": {
           "description": "Record terminal sessions as SVG animations",
@@ -1297,7 +2205,19 @@
             }
           ],
           "version": "1.1.0",
-          "last_release": "2020-01-18"
+          "last_release": "2020-01-18",
+          "metrics": {
+            "first_release": "2018-06-16",
+            "downloads": 831,
+            "license": "BSD-3-Clause",
+            "stars": 9754,
+            "contributors": 14,
+            "open_prs": 1,
+            "labels": [
+              "Quiet",
+              "Archived"
+            ]
+          }
         },
         "thefuck": {
           "description": "Magnificent application that corrects your previous console command",
@@ -1307,7 +2227,18 @@
             "fuck"
           ],
           "version": "3.32",
-          "last_release": "2022-01-02"
+          "last_release": "2022-01-02",
+          "metrics": {
+            "first_release": "2015-04-08",
+            "downloads": 9149,
+            "license": "MIT",
+            "stars": 98343,
+            "contributors": 196,
+            "open_prs": 155,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "tmuxp": {
           "description": "tmux session manager \u2014 save and load tmux sessions via config files",
@@ -1322,7 +2253,16 @@
             }
           ],
           "version": "1.84.0",
-          "last_release": "2026-11-29"
+          "last_release": "2026-11-29",
+          "metrics": {
+            "first_release": "2013-10-08",
+            "downloads": 73711,
+            "license": "MIT",
+            "stars": 4609,
+            "contributors": 77,
+            "open_prs": 33,
+            "labels": []
+          }
         },
         "xonsh": {
           "description": "Python-powered shell",
@@ -1334,7 +2274,15 @@
             "xonsh-uptime"
           ],
           "version": "0.25.0",
-          "last_release": "2026-10-22"
+          "last_release": "2026-10-22",
+          "metrics": {
+            "first_release": "2015-03-09",
+            "downloads": 253681,
+            "stars": 9730,
+            "contributors": 392,
+            "open_prs": 48,
+            "labels": []
+          }
         }
       }
     },
@@ -1349,7 +2297,16 @@
             "streamlink"
           ],
           "version": "8.6.3",
-          "last_release": "2026-10-29"
+          "last_release": "2026-10-29",
+          "metrics": {
+            "first_release": "2016-09-23",
+            "downloads": 186807,
+            "license": "BSD-2-Clause",
+            "stars": 12063,
+            "contributors": 339,
+            "open_prs": 14,
+            "labels": []
+          }
         },
         "youtube-dl": {
           "description": "Download videos from YouTube and other video sites",
@@ -1358,7 +2315,18 @@
             "youtube-dl"
           ],
           "version": "2021.12.17",
-          "last_release": "2021-12-16"
+          "last_release": "2021-12-16",
+          "metrics": {
+            "first_release": "2013-01-20",
+            "downloads": 158946,
+            "license": "Unlicense",
+            "stars": 141837,
+            "contributors": 1014,
+            "open_prs": 500,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "yt-dlp": {
           "description": "Feature-rich audio/video downloader supporting thousands of sites \u2014 actively maintained fork of youtube-dl",
@@ -1377,7 +2345,16 @@
             }
           ],
           "version": "2026.12.12",
-          "last_release": "2026-12-13"
+          "last_release": "2026-12-13",
+          "metrics": {
+            "first_release": "2021-01-15",
+            "downloads": 24668245,
+            "license": "Unlicense",
+            "stars": 217684,
+            "contributors": 1772,
+            "open_prs": 662,
+            "labels": []
+          }
         }
       }
     },
@@ -1392,7 +2369,16 @@
             "faker"
           ],
           "version": "40.83.0",
-          "last_release": "2026-12-17"
+          "last_release": "2026-12-17",
+          "metrics": {
+            "first_release": "2010-12-23",
+            "downloads": 79273092,
+            "license": "MIT",
+            "stars": 19561,
+            "contributors": 724,
+            "open_prs": 70,
+            "labels": []
+          }
         },
         "howdoi": {
           "description": "Instant coding answers via the command line",
@@ -1401,7 +2387,18 @@
             "howdoi"
           ],
           "version": "2.0.20",
-          "last_release": "2022-10-03"
+          "last_release": "2022-10-03",
+          "metrics": {
+            "first_release": "2012-11-24",
+            "downloads": 826,
+            "license": "MIT",
+            "stars": 10841,
+            "contributors": 87,
+            "open_prs": 2,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "magic-wormhole": {
           "description": "Tool to get things from one computer to another, safely",
@@ -1420,7 +2417,16 @@
             }
           ],
           "version": "0.25.0",
-          "last_release": "2026-11-26"
+          "last_release": "2026-11-26",
+          "metrics": {
+            "first_release": "2015-04-10",
+            "downloads": 780926,
+            "license": "MIT",
+            "stars": 23177,
+            "contributors": 103,
+            "open_prs": 24,
+            "labels": []
+          }
         },
         "pyclean": {
           "description": "Pure Python cross-platform pycache cleaner",
@@ -1429,7 +2435,15 @@
             "pyclean"
           ],
           "version": "3.7.0",
-          "last_release": "2026-05-23"
+          "last_release": "2026-05-23",
+          "metrics": {
+            "first_release": "2019-03-22",
+            "downloads": 418605,
+            "stars": 93,
+            "contributors": 6,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "qrcode": {
           "description": "Pure Python QR Code generator",
@@ -1444,7 +2458,15 @@
             }
           ],
           "version": "8.3.1",
-          "last_release": "2026-12-16"
+          "last_release": "2026-12-16",
+          "metrics": {
+            "first_release": "2011-11-10",
+            "downloads": 39813274,
+            "stars": 4972,
+            "contributors": 87,
+            "open_prs": 6,
+            "labels": []
+          }
         },
         "shortuuid": {
           "description": "Generator for concise, unambiguous, URL-safe UUIDs",
@@ -1453,7 +2475,18 @@
             "shortuuid"
           ],
           "version": "1.0.13",
-          "last_release": "2024-03-11"
+          "last_release": "2024-03-11",
+          "metrics": {
+            "first_release": "2011-01-08",
+            "downloads": 29147173,
+            "license": "BSD-3-Clause",
+            "stars": 2199,
+            "contributors": 44,
+            "open_prs": 0,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "speedtest-cli": {
           "description": "Command line interface for testing internet bandwidth using speedtest.net",
@@ -1462,7 +2495,19 @@
             "speedtest-cli"
           ],
           "version": "2.1.3",
-          "last_release": "2021-04-08"
+          "last_release": "2021-04-08",
+          "metrics": {
+            "first_release": "2013-07-31",
+            "downloads": 261339,
+            "license": "Apache-2.0",
+            "stars": 14021,
+            "contributors": 10,
+            "open_prs": 0,
+            "labels": [
+              "Quiet",
+              "Archived"
+            ]
+          }
         },
         "unp": {
           "description": "Command line tool that can unpack archives",
@@ -1471,7 +2516,17 @@
             "unp"
           ],
           "version": "0.3",
-          "last_release": "2014-08-24"
+          "last_release": "2014-08-24",
+          "metrics": {
+            "first_release": "2014-08-23",
+            "downloads": 105,
+            "stars": 457,
+            "contributors": 2,
+            "open_prs": 4,
+            "labels": [
+              "Quiet"
+            ]
+          }
         }
       }
     },
@@ -1492,7 +2547,16 @@
             }
           ],
           "version": "1.2.17",
-          "last_release": "2026-10-04"
+          "last_release": "2026-10-04",
+          "metrics": {
+            "first_release": "2025-03-25",
+            "downloads": 147,
+            "license": "MIT",
+            "stars": 0,
+            "contributors": 2,
+            "open_prs": 0,
+            "labels": []
+          }
         }
       }
     }
