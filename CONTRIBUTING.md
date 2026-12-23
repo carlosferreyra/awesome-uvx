@@ -5,44 +5,47 @@ contributing to this curated list of Python CLI tools.
 
 ## Adding a New Tool
 
-To add a new CLI tool to the list:
+This list covers Python command-line tools that install with `uvx` or `pipx`.
 
-1. The tool must be installable via UVX or PIPX, and it must pass this repo's `uvx` validation
-2. The tool must be a command-line interface (CLI) tool
-3. The tool should have credible support and remain useful on its documented platforms
-4. The tool should be useful for a general audience
-5. The tool should offer a clear capability or practical advantage over existing entries
+<!-- Shared by awesome-bunx, awesome-uvx and awesome-cargo-install.
+     Edit it in carlosferreyra/.github (awesome-lists/policy.md), then copy it here. -->
 
-Assess support in context: mature, stable, or feature-complete tools do not need frequent
-releases. Explain the tool's distinct value, documented invocation, supported platforms, and
-material prerequisites such as accounts, payment, credentials, or external services.
+### What gets listed
 
-Use official documentation and registry metadata to qualify a proposal. Treat installation and
-a meaningful CLI invocation as separate validation, following this repository's checks before
-acceptance. Do not claim that metadata or a successful installation alone proves runtime behavior.
+Any tool is welcome, whatever its age, stars or downloads. It must:
 
-GitHub stars may help prioritize research among otherwise suitable candidates. There is no minimum
-star count, and popularity alone does not determine addition, retention, replacement, or removal.
-Do not disadvantage niche tools, new projects, non-GitHub hosting, or packages in shared monorepos.
+1. Install from this list's registry and run as a command-line tool.
+2. Pass this repository's install check.
+3. Have public source code, and an accurate description and link.
+4. Do something useful that its description makes clear.
+5. Not be malicious, deceptive or a copy of another package.
 
-### Updating, Replacing, or Removing a Tool
+You may submit your own tool. Say so in the pull request.
 
-Prefer the smallest correction that restores usefulness: update commands, package names, URLs,
-prerequisites, descriptions, or version guidance before proposing removal.
+Mention anything a user needs first, such as an account, payment, credentials, another program or a
+specific platform.
 
-A removal needs a specific, corroborated reason that keeping the entry would mislead or poorly
-serve users, such as confirmed package unavailability, persistent failure on a supported platform,
-misleading package identity, explicit retirement affecting continued use, or a material unresolved
-security problem that cannot reasonably be addressed by an upgrade or usage correction.
+Stars, downloads, contributors and similar numbers help readers judge a tool. They never decide
+whether it's added, kept or removed.
 
-Archival, feature completeness, old releases, quiet development, low stars, or a more popular
-competitor alone do not justify deletion. Defer when evidence is insufficient, and distinguish
-temporary outages or unsupported environments from defects in the tool.
+### Updating, replacing or removing a tool
 
-For a replacement, verify the successor and compare essential functionality, platform coverage,
-prerequisites, migration costs, and lost capabilities. Explain what users gain and lose, with
-evidence and estimated maintainer effort. Choose an explicit outcome: retain, update, replace,
-remove, or defer.
+Prefer the smallest fix that makes an entry useful again, such as a corrected command, link,
+description or version note.
+
+A tool is removed only if it:
+
+- can no longer be installed;
+- stays broken on a platform it supports;
+- turns out to be deceptive or malicious; or
+- has a serious security problem that an upgrade or a usage note can't solve.
+
+Being archived, finished, quiet, unpopular or less popular than an alternative isn't a reason to
+remove it. A temporary outage or an unsupported environment isn't either.
+
+To replace a tool, explain what users gain and lose by switching.
+
+<!-- End of shared policy -->
 
 ### Required Information
 
