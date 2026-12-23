@@ -851,7 +851,7 @@
             "first_release": "2024-11-13",
             "downloads": 37217155,
             "license": "MIT",
-            "stars": 203850,
+            "stars": 203855,
             "contributors": 136,
             "open_prs": 611,
             "labels": []
@@ -950,7 +950,7 @@
             "first_release": "2012-04-09",
             "downloads": 3988179,
             "license": "MIT",
-            "stars": 47885,
+            "stars": 47887,
             "contributors": 646,
             "open_prs": 237,
             "labels": []
@@ -1102,7 +1102,7 @@
             "license": "MIT",
             "stars": 42348,
             "contributors": 699,
-            "open_prs": 86,
+            "open_prs": 87,
             "labels": []
           }
         },
@@ -1273,7 +1273,7 @@
             "first_release": "2019-08-26",
             "downloads": 7278075,
             "license": "MIT",
-            "stars": 3926,
+            "stars": 3927,
             "contributors": 94,
             "open_prs": 6,
             "labels": []
@@ -1327,7 +1327,7 @@
             "first_release": "2025-04-30",
             "downloads": 62475637,
             "license": "MIT",
-            "stars": 20735,
+            "stars": 20736,
             "contributors": 58,
             "open_prs": 16,
             "labels": []
@@ -1587,7 +1587,7 @@
             "downloads": 11393246,
             "stars": 13174,
             "contributors": 507,
-            "open_prs": 21,
+            "open_prs": 23,
             "labels": []
           }
         },
@@ -1624,7 +1624,7 @@
             "first_release": "2024-02-15",
             "downloads": 207324706,
             "license": "MIT OR Apache-2.0",
-            "stars": 93678,
+            "stars": 93679,
             "contributors": 622,
             "open_prs": 787,
             "labels": []
@@ -2355,7 +2355,7 @@
             "first_release": "2021-01-15",
             "downloads": 24668245,
             "license": "Unlicense",
-            "stars": 217695,
+            "stars": 217698,
             "contributors": 1772,
             "open_prs": 662,
             "labels": []

@@ -477,7 +477,7 @@ uvx --from django django-admin startproject myproject
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [black](https://github.com/psf/black) | The uncompromising Python code formatter | `black` | 26.12.0<br>2026-12-06 | ★ 42.3k<br>↓ 110.3M | 699 contributors<br>86 open PRs | MIT |
+| [black](https://github.com/psf/black) | The uncompromising Python code formatter | `black` | 26.12.0<br>2026-12-06 | ★ 42.3k<br>↓ 110.3M | 699 contributors<br>87 open PRs | MIT |
 | [check-jsonschema](https://check-jsonschema.readthedocs.io/) | Validate JSON and YAML files against JSON Schema | `check-jsonschema` | 0.40.0<br>2026-11-28 | ★ 363<br>↓ 4M | 37 contributors<br>7 open PRs | — |
 | [coverage](https://coverage.readthedocs.io/) | Code coverage measurement | `coverage`, `coverage3` | 7.18.0<br>2026-11-29 | ★ 3.4k<br>↓ 379.2M | 253 contributors<br>73 open PRs | Apache-2.0 |
 | [deptry](https://deptry.com/) | Check Python projects for dependency declaration issues | `deptry` | 0.25.1<br>2026-03-18 | ★ 1.5k<br>↓ 15.4M | 16 contributors<br>35 open PRs | MIT |
@@ -570,7 +570,7 @@ uvx --from scalene scalene script.py
 | [poetry](https://python-poetry.org/) | Python packaging and dependency management | `poetry` | 2.5.3<br>2026-12-08 | ★ 34.3k<br>↓ 44.6M | 706 contributors<br>215 open PRs | MIT |
 | [py2app](https://py2app.readthedocs.io/) | Create standalone Mac OS X applications | `py2applet` | 0.28.10<br>2026-02-13 | ★ 426<br>↓ 28.1k | 31 contributors<br>17 open PRs | — |
 | [pyarmor](https://pyarmor.dashingsoft.com/) | Tool for obfuscating Python scripts | `pyarmor`, `pyarmor-7`, `pyarmor-8`, `pyarmor-auth` | 9.3.2<br>2026-12-18 | ★ 5.2k<br>↓ 373.8k | 40 contributors<br>0 open PRs | — |
-| [pyinstaller](https://www.pyinstaller.org/) | Convert Python programs into stand-alone executables | `pyi-archive_viewer`, `pyi-bindepend`, `pyi-grab_version`, `pyi-makespec`, `pyi-set_version`, `pyinstaller` | 6.22.3<br>2026-09-12 | ★ 13.1k<br>↓ 11.3M | 507 contributors<br>21 open PRs | — |
+| [pyinstaller](https://www.pyinstaller.org/) | Convert Python programs into stand-alone executables | `pyi-archive_viewer`, `pyi-bindepend`, `pyi-grab_version`, `pyi-makespec`, `pyi-set_version`, `pyinstaller` | 6.22.3<br>2026-09-12 | ★ 13.1k<br>↓ 11.3M | 507 contributors<br>23 open PRs | — |
 | [shiv](https://github.com/linkedin/shiv) | Build fully self-contained Python zipapps | `shiv`, `shiv-info` | 1.0.8<br>2024-11-01 | ★ 1.9k<br>↓ 409.3k | 45 contributors<br>19 open PRs | BSD-2-Clause<br>**Quiet** |
 | [uv](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | `uv` | 0.14.0<br>2026-12-17 | ★ 93.6k<br>↓ 207.3M | 622 contributors<br>787 open PRs | MIT OR Apache-2.0 |
 | [uv-upsync](https://github.com/pivoshenko/uv-upsync) | uv-upsync is a uv-native tool for automated dependency updates and version bumping in pyproject.toml | `uv-upsync` | 2.5.1<br>2026-12-13 | ★ 8<br>↓ 875 | 2 contributors<br>0 open PRs | MIT |
