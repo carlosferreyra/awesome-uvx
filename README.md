@@ -38,7 +38,7 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 - [Documents & Conversion](#documents-and-conversion) (6)
 - [HTTP & API Tools](#http-and-api-tools) (4)
 - [Web Frameworks & Servers](#web-frameworks-and-servers) (4)
-- [Testing & Code Quality](#testing-and-code-quality) (15)
+- [Testing & Code Quality](#testing-and-code-quality) (16)
 - [Profiling & Performance](#profiling-and-performance) (2)
 - [Packaging & Releases](#packaging-and-releases) (11)
 - [Security & Auditing](#security-and-auditing) (9)
@@ -481,6 +481,7 @@ uvx --from django django-admin startproject myproject
 | [black](https://github.com/psf/black) | The uncompromising Python code formatter | `black` | 26.12.0<br>2026-12-06 | ★ 42.3k<br>↓ 104.7M | 712 contributors<br>127 open PRs | MIT |
 | [check-jsonschema](https://check-jsonschema.readthedocs.io/) | Validate JSON and YAML files against JSON Schema | `check-jsonschema` | 0.40.0<br>2026-11-28 | ★ 363<br>↓ 3.8M | 37 contributors<br>7 open PRs | — |
 | [coverage](https://coverage.readthedocs.io/) | Code coverage measurement | `coverage`, `coverage3` | 7.18.1<br>2026-12-27 | ★ 3.4k<br>↓ 367.8M | 259 contributors<br>78 open PRs | Apache-2.0 |
+| [coverwhy](https://github.com/shoubhitroy-create/coverwhy) | Explain changes in coverage and test results from saved reports, offline | `coverwhy`, `coverwhy-baseline`, `coverwhy-tests`, `coverwhy-platform`, `coverwhy-merge-lines`, `coverwhy-diff`, `coverwhy-quality-union` | — | — | — | — |
 | [deptry](https://deptry.com/) | Check Python projects for dependency declaration issues | `deptry` | 0.25.1<br>2026-03-18 | ★ 1.5k<br>↓ 14.4M | 16 contributors<br>35 open PRs | MIT |
 | [mypy](https://mypy.readthedocs.io/) | Optional static typing for Python | `mypy` | 2.5.0<br>2026-12-16 | ★ 20.8k<br>↓ 201.4M | 883 contributors<br>644 open PRs | MIT |
 | [nox](https://nox.thea.codes/) | Flexible test automation | `nox`, `tox-to-nox` | 2026.12.24<br>2026-12-25 | ★ 1.5k<br>↓ 4M | 169 contributors<br>31 open PRs | Apache-2.0 |
@@ -502,6 +503,24 @@ Validate data.json against a local JSON Schema
 
 ```sh
 uvx --from check-jsonschema check-jsonschema --schemafile schema.json data.json
+```
+
+</details>
+
+
+<details>
+<summary>coverwhy examples</summary>
+
+Try a built-in JUnit example without files
+
+```sh
+uvx --from coverwhy coverwhy-tests demo
+```
+
+Compare two saved JUnit reports for changed or missing test identities
+
+```sh
+uvx --from coverwhy coverwhy-tests compare old.xml new.xml
 ```
 
 </details>
