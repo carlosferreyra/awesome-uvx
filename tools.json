@@ -628,6 +628,13 @@
             ]
           }
         },
+        "pip-skill": {
+          "description": "Build agent skills from the signatures and docstrings of an installed Python package",
+          "url": "https://github.com/xmpuspus/pip-skill",
+          "execs": [
+            "pip-skill"
+          ]
+        },
         "pudb": {
           "description": "Full-screen, console-based visual debugger for Python",
           "url": "https://github.com/inducer/pudb",

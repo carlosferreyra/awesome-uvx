@@ -25,7 +25,7 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 <a href="https://github.com/carlosferreyra/awesome-bunx">awesome-bunx</a> and
 <a href="https://github.com/carlosferreyra/awesome-cargo-install">awesome-cargo-install</a>.
 
-**114 tools across 18 categories.**
+**115 tools across 18 categories.**
 
 ## Contents
 
@@ -33,7 +33,7 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 - [AI & Machine Learning](#ai-and-machine-learning) (6)
 - [Data Processing & Exploration](#data-processing-and-exploration) (5)
 - [Database & SQL Tools](#database-and-sql-tools) (11)
-- [Development Tools](#development-tools) (7)
+- [Development Tools](#development-tools) (8)
 - [Documentation](#documentation) (4)
 - [Documents & Conversion](#documents-and-conversion) (6)
 - [HTTP & API Tools](#http-and-api-tools) (4)
@@ -292,6 +292,7 @@ uvx --from sqlparse sqlformat --reindent --keywords upper query.sql
 | [copier](https://copier.readthedocs.io/) | Library for rendering project templates | `copier` | 9.19.3<br>2026-12-27 | ★ 3.8k<br>↓ 2.8M | 139 contributors<br>59 open PRs | MIT |
 | [ipython](https://ipython.org/) | Enhanced interactive Python shell | `ipython`, `ipython3` | 9.19.1<br>2026-11-23 | ★ 16.8k<br>↓ 123.8M | 1.1k contributors<br>53 open PRs | BSD-3-Clause |
 | [jupyter-core](https://jupyter.org/) | Core functionality for Jupyter projects | `jupyter`, `jupyter-migrate`, `jupyter-troubleshoot` | 5.9.1<br>2025-10-16 | ★ 219<br>↓ 116.9M | 72 contributors<br>23 open PRs | BSD-3-Clause<br>**Quiet** |
+| [pip-skill](https://github.com/xmpuspus/pip-skill) | Build agent skills from the signatures and docstrings of an installed Python package | `pip-skill` | — | — | — | — |
 | [pudb](https://github.com/inducer/pudb) | Full-screen, console-based visual debugger for Python | `pudb` | 2026.1<br>2026-10-13 | ★ 3.2k<br>↓ 629.5k | 109 contributors<br>26 open PRs | MIT |
 | [typer](https://typer.tiangolo.com/) | Build CLI applications | `typer` | 0.30.2<br>2026-12-28 | ★ 20.6k<br>↓ 327M | 107 contributors<br>50 open PRs | MIT |
 
