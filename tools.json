@@ -268,6 +268,16 @@
             "labels": []
           }
         },
+        "rowfox": {
+          "description": "Compare CSV exports by key and catch missing rows even when totals match",
+          "url": "https://github.com/danielfullsite/rowfox",
+          "execs": [
+            "rowfox",
+            "rowfox-mcp",
+            "reportrift",
+            "reportrift-mcp"
+          ]
+        },
         "visidata": {
           "description": "Interactive multitool for exploring, analyzing, and converting datasets in the terminal",
           "url": "https://github.com/saulpw/visidata",
