@@ -25,13 +25,13 @@ Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>
 <a href="https://github.com/carlosferreyra/awesome-bunx">awesome-bunx</a> and
 <a href="https://github.com/carlosferreyra/awesome-cargo-install">awesome-cargo-install</a>.
 
-**116 tools across 18 categories.**
+**117 tools across 18 categories.**
 
 ## Contents
 
 
 - [AI & Machine Learning](#ai-and-machine-learning) (6)
-- [Data Processing & Exploration](#data-processing-and-exploration) (5)
+- [Data Processing & Exploration](#data-processing-and-exploration) (6)
 - [Database & SQL Tools](#database-and-sql-tools) (11)
 - [Development Tools](#development-tools) (8)
 - [Documentation](#documentation) (4)
@@ -145,6 +145,7 @@ uvx --from rote-cli rote compile ./my-skill --runtime python --out ./build
 | [genokeeper](https://github.com/genokeeper/genokeeper) | Analyse your own 30x whole-genome FASTQ on an Apple-silicon Mac: DeepVariant calls on GRCh38, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device | `genokeeper` | 0.5.0<br>2026-12-27 | ★ 3<br>↓ 531 | 3 contributors<br>12 open PRs | AGPL-3.0-or-later<br>**New** |
 | [jc](https://github.com/kellyjonbrazil/jc) | Convert command output and file formats to structured JSON | `jc` | 1.27.0<br>2026-12-23 | ★ 8.7k<br>↓ 561.6k | 108 contributors<br>12 open PRs | MIT |
 | [jello](https://github.com/kellyjonbrazil/jello) | Filter JSON and JSON Lines using Python expressions | `jello` | 2.1.0<br>2026-12-06 | ★ 536<br>↓ 4.7k | 7 contributors<br>0 open PRs | MIT |
+| [rowfox](https://github.com/danielfullsite/rowfox) | Compare CSV exports by key and catch missing rows even when totals match | `rowfox`, `rowfox-mcp`, `reportrift`, `reportrift-mcp` | — | — | — | — |
 | [visidata](https://github.com/saulpw/visidata) | Interactive multitool for exploring, analyzing, and converting datasets in the terminal | `vd`, `visidata` | 3.5.1<br>2026-12-14 | ★ 9.5k<br>↓ 30.2k | 131 contributors<br>4 open PRs | GPL-3.0 |
 
 
